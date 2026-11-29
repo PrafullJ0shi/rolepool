@@ -1,5 +1,45 @@
 [
  {
+  "company": "Stellar Development Foundation",
+  "from": "STEADY",
+  "to": "COOLING",
+  "at": "2026-11-29T04:11:39Z",
+  "board": "https://jobs.ashbyhq.com/stellar",
+  "why": "H=-48.4, open=10, new 7d=0, closed 7d=2, days since a new role=11"
+ },
+ {
+  "company": "Pyth Network",
+  "from": "FROZEN",
+  "to": "CHECK-BOARD",
+  "at": "2026-11-29T04:11:39Z",
+  "board": "https://jobs.ashbyhq.com/pythnetwork",
+  "why": "H=-10.0, open=0, new 7d=0, closed 7d=0, days since a new role=None"
+ },
+ {
+  "company": "Helius",
+  "from": "COOLING",
+  "to": "STEADY",
+  "at": "2026-11-29T04:11:39Z",
+  "board": "https://jobs.ashbyhq.com/helius",
+  "why": "H=5.3, open=7, new 7d=2, closed 7d=2, days since a new role=5"
+ },
+ {
+  "company": "ether.fi",
+  "from": "COOLING",
+  "to": "STEADY",
+  "at": "2026-11-29T04:11:39Z",
+  "board": "https://jobs.ashbyhq.com/ether.fi",
+  "why": "H=-23.2, open=12, new 7d=0, closed 7d=1, days since a new role=20"
+ },
+ {
+  "company": "Ellipsis Labs",
+  "from": "COOLING",
+  "to": "STEADY",
+  "at": "2026-11-29T04:11:39Z",
+  "board": "https://jobs.ashbyhq.com/ellipsislabs",
+  "why": "H=-16.5, open=12, new 7d=0, closed 7d=0, days since a new role=31"
+ },
+ {
   "company": "Wintermute",
   "from": "STEADY",
   "to": "COOLING",

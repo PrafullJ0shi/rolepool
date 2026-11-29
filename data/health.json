@@ -1,5 +1,5 @@
 {
- "swept_at": "2026-11-28T04:10:19Z",
+ "swept_at": "2026-11-29T04:11:39Z",
  "ats": [
   {
    "company": "Blockstream",
@@ -9,7 +9,17 @@
    "ok": false,
    "jobs": 0,
    "error": "no board",
-   "seconds": 1.82
+   "seconds": 1.93
+  },
+  {
+   "company": "Pyth Network",
+   "slug": "pyth-network",
+   "ats": "ashby",
+   "token": "pythnetwork",
+   "ok": false,
+   "jobs": 0,
+   "error": "no board",
+   "seconds": 4.08
   },
   {
    "company": "0x",
@@ -19,7 +29,7 @@
    "ok": true,
    "jobs": 4,
    "error": null,
-   "seconds": 0.07
+   "seconds": 0.04
   },
   {
    "company": "1inch",
@@ -29,7 +39,7 @@
    "ok": true,
    "jobs": 3,
    "error": null,
-   "seconds": 0.68
+   "seconds": 0.04
   },
   {
    "company": "a16z crypto",
@@ -39,7 +49,7 @@
    "ok": true,
    "jobs": 20,
    "error": null,
-   "seconds": 0.16
+   "seconds": 0.1
   },
   {
    "company": "Alchemy",
@@ -49,7 +59,7 @@
    "ok": true,
    "jobs": 17,
    "error": null,
-   "seconds": 0.56
+   "seconds": 0.51
   },
   {
    "company": "Allium",
@@ -59,7 +69,7 @@
    "ok": true,
    "jobs": 14,
    "error": null,
-   "seconds": 1.06
+   "seconds": 1.02
   },
   {
    "company": "Almanak",
@@ -69,7 +79,7 @@
    "ok": true,
    "jobs": 0,
    "error": null,
-   "seconds": 0.17
+   "seconds": 0.14
   },
   {
    "company": "Amber Group",
@@ -79,7 +89,7 @@
    "ok": true,
    "jobs": 3,
    "error": null,
-   "seconds": 0.77
+   "seconds": 0.5
   },
   {
    "company": "Anagram",
@@ -89,7 +99,7 @@
    "ok": true,
    "jobs": 1,
    "error": null,
-   "seconds": 1.51
+   "seconds": 1.59
   },
   {
    "company": "Anchorage Digital",
@@ -99,7 +109,7 @@
    "ok": true,
    "jobs": 19,
    "error": null,
-   "seconds": 3.94
+   "seconds": 0.98
   },
   {
    "company": "Animoca Brands",
@@ -109,7 +119,7 @@
    "ok": true,
    "jobs": 12,
    "error": null,
-   "seconds": 1.41
+   "seconds": 1.48
   },
   {
    "company": "Aptos Foundation",
@@ -119,7 +129,7 @@
    "ok": true,
    "jobs": 1,
    "error": null,
-   "seconds": 1.84
+   "seconds": 2.0
   },
   {
    "company": "Aptos Labs",
@@ -129,7 +139,7 @@
    "ok": true,
    "jobs": 7,
    "error": null,
-   "seconds": 0.08
+   "seconds": 0.4
   },
   {
    "company": "Arbitrum Foundation",
@@ -139,7 +149,7 @@
    "ok": true,
    "jobs": 4,
    "error": null,
-   "seconds": 1.45
+   "seconds": 1.53
   },
   {
    "company": "Aster",
@@ -149,7 +159,7 @@
    "ok": true,
    "jobs": 4,
    "error": null,
-   "seconds": 1.88
+   "seconds": 2.0
   },
   {
    "company": "Aurora Labs",
@@ -159,7 +169,7 @@
    "ok": true,
    "jobs": 2,
    "error": null,
-   "seconds": 2.28
+   "seconds": 2.48
   },
   {
    "company": "B2C2",
@@ -169,7 +179,7 @@
    "ok": true,
    "jobs": 5,
    "error": null,
-   "seconds": 0.07
+   "seconds": 0.04
   },
   {
    "company": "Bastion",
@@ -179,7 +189,7 @@
    "ok": true,
    "jobs": 6,
    "error": null,
-   "seconds": 1.43
+   "seconds": 1.58
   },
   {
    "company": "Binance",
@@ -189,7 +199,7 @@
    "ok": true,
    "jobs": 223,
    "error": null,
-   "seconds": 0.3
+   "seconds": 0.63
   },
   {
    "company": "Bitfinex",
@@ -199,7 +209,7 @@
    "ok": true,
    "jobs": 23,
    "error": null,
-   "seconds": 0.7
+   "seconds": 0.28
   },
   {
    "company": "BitGo",
@@ -209,7 +219,7 @@
    "ok": true,
    "jobs": 60,
    "error": null,
-   "seconds": 0.34
+   "seconds": 0.49
   },
   {
    "company": "Bitpanda",
@@ -219,7 +229,7 @@
    "ok": true,
    "jobs": 36,
    "error": null,
-   "seconds": 0.68
+   "seconds": 0.9
   },
   {
    "company": "Bitvavo",
@@ -229,7 +239,7 @@
    "ok": true,
    "jobs": 13,
    "error": null,
-   "seconds": 0.92
+   "seconds": 1.21
   },
   {
    "company": "Block",
@@ -239,7 +249,7 @@
    "ok": true,
    "jobs": 183,
    "error": null,
-   "seconds": 1.12
+   "seconds": 1.19
   },
   {
    "company": "Block Labs",
@@ -249,7 +259,7 @@
    "ok": true,
    "jobs": 4,
    "error": null,
-   "seconds": 1.25
+   "seconds": 1.51
   },
   {
    "company": "Blockchain.com",
@@ -259,7 +269,7 @@
    "ok": true,
    "jobs": 37,
    "error": null,
-   "seconds": 1.09
+   "seconds": 1.48
   },
   {
    "company": "Blockdaemon",
@@ -269,7 +279,7 @@
    "ok": true,
    "jobs": 1,
    "error": null,
-   "seconds": 1.45
+   "seconds": 1.6
   },
   {
    "company": "Blockworks",
@@ -279,7 +289,7 @@
    "ok": true,
    "jobs": 4,
    "error": null,
-   "seconds": 2.0
+   "seconds": 2.5
   },
   {
    "company": "bloXroute Labs",
@@ -289,7 +299,7 @@
    "ok": true,
    "jobs": 0,
    "error": null,
-   "seconds": 11.07
+   "seconds": 0.5
   },
   {
    "company": "Boost",
@@ -299,7 +309,7 @@
    "ok": true,
    "jobs": 0,
    "error": null,
-   "seconds": 2.28
+   "seconds": 2.63
   },
   {
    "company": "Braiins",
@@ -309,7 +319,7 @@
    "ok": true,
    "jobs": 4,
    "error": null,
-   "seconds": 2.5
+   "seconds": 2.78
   },
   {
    "company": "Brale",
@@ -319,7 +329,7 @@
    "ok": true,
    "jobs": 2,
    "error": null,
-   "seconds": 2.86
+   "seconds": 2.99
   },
   {
    "company": "Brave",
@@ -329,7 +339,7 @@
    "ok": true,
    "jobs": 11,
    "error": null,
-   "seconds": 0.12
+   "seconds": 0.48
   },
   {
    "company": "BVNK",
@@ -339,7 +349,7 @@
    "ok": true,
    "jobs": 43,
    "error": null,
-   "seconds": 0.63
+   "seconds": 0.99
   },
   {
    "company": "Bybit",
@@ -349,7 +359,7 @@
    "ok": true,
    "jobs": 165,
    "error": null,
-   "seconds": 1.22
+   "seconds": 1.15
   },
   {
    "company": "Casa",
@@ -359,7 +369,7 @@
    "ok": true,
    "jobs": 1,
    "error": null,
-   "seconds": 1.09
+   "seconds": 1.45
   },
   {
    "company": "Celestia",
@@ -369,7 +379,7 @@
    "ok": true,
    "jobs": 0,
    "error": null,
-   "seconds": 0.06
+   "seconds": 0.04
   },
   {
    "company": "Centrifuge",
@@ -379,7 +389,7 @@
    "ok": true,
    "jobs": 1,
    "error": null,
-   "seconds": 1.11
+   "seconds": 0.47
   },
   {
    "company": "CertiK",
@@ -389,7 +399,7 @@
    "ok": true,
    "jobs": 28,
    "error": null,
-   "seconds": 0.95
+   "seconds": 0.98
   },
   {
    "company": "Chainalysis",
@@ -399,7 +409,7 @@
    "ok": true,
    "jobs": 50,
    "error": null,
-   "seconds": 1.68
+   "seconds": 1.99
   },
   {
    "company": "Chaincode Labs",
@@ -409,7 +419,7 @@
    "ok": true,
    "jobs": 1,
    "error": null,
-   "seconds": 0.56
+   "seconds": 0.96
   },
   {
    "company": "Coinbase",
@@ -417,9 +427,9 @@
    "ats": "greenhouse",
    "token": "coinbase",
    "ok": true,
-   "jobs": 256,
+   "jobs": 257,
    "error": null,
-   "seconds": 1.16
+   "seconds": 1.5
   },
   {
    "company": "Coinflow",
@@ -429,7 +439,7 @@
    "ok": true,
    "jobs": 18,
    "error": null,
-   "seconds": 1.73
+   "seconds": 1.96
   },
   {
    "company": "CoinGecko",
@@ -439,7 +449,7 @@
    "ok": true,
    "jobs": 6,
    "error": null,
-   "seconds": 0.24
+   "seconds": 0.52
   },
   {
    "company": "CoinList",
@@ -449,7 +459,7 @@
    "ok": true,
    "jobs": 0,
    "error": null,
-   "seconds": 0.11
+   "seconds": 0.13
   },
   {
    "company": "CoinMarketCap",
@@ -459,7 +469,7 @@
    "ok": true,
    "jobs": 8,
    "error": null,
-   "seconds": 0.61
+   "seconds": 0.94
   },
   {
    "company": "Coins.ph",
@@ -469,7 +479,7 @@
    "ok": true,
    "jobs": 91,
    "error": null,
-   "seconds": 1.1
+   "seconds": 1.03
   },
   {
    "company": "CoinsPaid",
@@ -479,7 +489,7 @@
    "ok": true,
    "jobs": 31,
    "error": null,
-   "seconds": 0.8
+   "seconds": 0.63
   },
   {
    "company": "CoinTracker",
@@ -489,7 +499,7 @@
    "ok": true,
    "jobs": 3,
    "error": null,
-   "seconds": 1.5
+   "seconds": 1.93
   },
   {
    "company": "Conduit",
@@ -499,7 +509,7 @@
    "ok": true,
    "jobs": 1,
    "error": null,
-   "seconds": 1.79
+   "seconds": 2.08
   },
   {
    "company": "Consensys",
@@ -509,7 +519,7 @@
    "ok": true,
    "jobs": 4,
    "error": null,
-   "seconds": 2.24
+   "seconds": 2.33
   },
   {
    "company": "Copper",
@@ -519,7 +529,7 @@
    "ok": true,
    "jobs": 0,
    "error": null,
-   "seconds": 0.1
+   "seconds": 0.34
   },
   {
    "company": "Cosmos Labs",
@@ -529,7 +539,7 @@
    "ok": true,
    "jobs": 1,
    "error": null,
-   "seconds": 0.6
+   "seconds": 0.83
   },
   {
    "company": "CoW DAO",
@@ -539,7 +549,7 @@
    "ok": true,
    "jobs": 0,
    "error": null,
-   "seconds": 2.44
+   "seconds": 2.59
   },
   {
    "company": "Cryptio",
@@ -549,7 +559,7 @@
    "ok": true,
    "jobs": 0,
    "error": null,
-   "seconds": 2.79
+   "seconds": 3.06
   },
   {
    "company": "Crypto Finance",
@@ -559,7 +569,7 @@
    "ok": true,
    "jobs": 3,
    "error": null,
-   "seconds": 0.08
+   "seconds": 0.12
   },
   {
    "company": "Crypto.com",
@@ -569,7 +579,7 @@
    "ok": true,
    "jobs": 94,
    "error": null,
-   "seconds": 0.6
+   "seconds": 0.38
   },
   {
    "company": "Decentraland",
@@ -579,7 +589,7 @@
    "ok": true,
    "jobs": 0,
    "error": null,
-   "seconds": 0.59
+   "seconds": 0.53
   },
   {
    "company": "DFINITY",
@@ -589,7 +599,7 @@
    "ok": true,
    "jobs": 0,
    "error": null,
-   "seconds": 0.1
+   "seconds": 0.51
   },
   {
    "company": "Digital Currency Group",
@@ -599,7 +609,7 @@
    "ok": true,
    "jobs": 1,
    "error": null,
-   "seconds": 0.5
+   "seconds": 1.0
   },
   {
    "company": "Distributed Crafts",
@@ -609,7 +619,7 @@
    "ok": true,
    "jobs": 0,
    "error": null,
-   "seconds": 0.07
+   "seconds": 0.16
   },
   {
    "company": "Douro Labs",
@@ -619,7 +629,7 @@
    "ok": true,
    "jobs": 2,
    "error": null,
-   "seconds": 2.29
+   "seconds": 2.56
   },
   {
    "company": "Dune",
@@ -629,7 +639,7 @@
    "ok": true,
    "jobs": 1,
    "error": null,
-   "seconds": 2.72
+   "seconds": 2.96
   },
   {
    "company": "Eclipse",
@@ -639,7 +649,7 @@
    "ok": true,
    "jobs": 1,
    "error": null,
-   "seconds": 0.6
+   "seconds": 0.88
   },
   {
    "company": "Eco",
@@ -659,7 +669,7 @@
    "ok": true,
    "jobs": 1,
    "error": null,
-   "seconds": 2.5
+   "seconds": 3.0
   },
   {
    "company": "Ellipsis Labs",
@@ -669,7 +679,7 @@
    "ok": true,
    "jobs": 12,
    "error": null,
-   "seconds": 2.9
+   "seconds": 3.09
   },
   {
    "company": "Elliptic",
@@ -679,7 +689,7 @@
    "ok": true,
    "jobs": 24,
    "error": null,
-   "seconds": 2.96
+   "seconds": 3.46
   },
   {
    "company": "ether.fi",
@@ -689,7 +699,7 @@
    "ok": true,
    "jobs": 12,
    "error": null,
-   "seconds": 3.41
+   "seconds": 3.46
   },
   {
    "company": "ETHGlobal",
@@ -699,7 +709,7 @@
    "ok": true,
    "jobs": 0,
    "error": null,
-   "seconds": 3.5
+   "seconds": 3.98
   },
   {
    "company": "FalconX",
@@ -709,7 +719,7 @@
    "ok": true,
    "jobs": 14,
    "error": null,
-   "seconds": 0.06
+   "seconds": 0.04
   },
   {
    "company": "Figment",
@@ -719,7 +729,7 @@
    "ok": true,
    "jobs": 0,
    "error": null,
-   "seconds": 0.49
+   "seconds": 0.5
   },
   {
    "company": "Figure",
@@ -727,9 +737,9 @@
    "ats": "greenhouse",
    "token": "figure",
    "ok": true,
-   "jobs": 30,
+   "jobs": 29,
    "error": null,
-   "seconds": 0.58
+   "seconds": 0.56
   },
   {
    "company": "Filecoin Foundation",
@@ -749,7 +759,7 @@
    "ok": true,
    "jobs": 37,
    "error": null,
-   "seconds": 1.07
+   "seconds": 1.15
   },
   {
    "company": "Flashbots",
@@ -759,7 +769,7 @@
    "ok": true,
    "jobs": 0,
    "error": null,
-   "seconds": 2.47
+   "seconds": 2.94
   },
   {
    "company": "Flowdesk",
@@ -769,7 +779,7 @@
    "ok": true,
    "jobs": 10,
    "error": null,
-   "seconds": 1.06
+   "seconds": 1.04
   },
   {
    "company": "Foundry",
@@ -789,7 +799,7 @@
    "ok": true,
    "jobs": 0,
    "error": null,
-   "seconds": 0.08
+   "seconds": 0.11
   },
   {
    "company": "Fuel Labs",
@@ -799,7 +809,7 @@
    "ok": true,
    "jobs": 1,
    "error": null,
-   "seconds": 0.07
+   "seconds": 0.03
   },
   {
    "company": "Galaxy",
@@ -807,7 +817,7 @@
    "ats": "greenhouse",
    "token": "galaxydigitalservices",
    "ok": true,
-   "jobs": 53,
+   "jobs": 51,
    "error": null,
    "seconds": 1.5
   },
@@ -819,7 +829,7 @@
    "ok": true,
    "jobs": 4,
    "error": null,
-   "seconds": 0.49
+   "seconds": 0.46
   },
   {
    "company": "Gemini",
@@ -829,7 +839,7 @@
    "ok": true,
    "jobs": 22,
    "error": null,
-   "seconds": 1.55
+   "seconds": 1.64
   },
   {
    "company": "Gensyn",
@@ -849,7 +859,7 @@
    "ok": true,
    "jobs": 0,
    "error": null,
-   "seconds": 1.36
+   "seconds": 1.92
   },
   {
    "company": "Grayscale",
@@ -859,7 +869,7 @@
    "ok": true,
    "jobs": 5,
    "error": null,
-   "seconds": 2.05
+   "seconds": 2.12
   },
   {
    "company": "GSR",
@@ -879,7 +889,7 @@
    "ok": true,
    "jobs": 9,
    "error": null,
-   "seconds": 0.07
+   "seconds": 0.04
   },
   {
    "company": "Hashgraph",
@@ -889,7 +899,7 @@
    "ok": true,
    "jobs": 3,
    "error": null,
-   "seconds": 0.95
+   "seconds": 1.47
   },
   {
    "company": "Helius",
@@ -899,7 +909,7 @@
    "ok": true,
    "jobs": 7,
    "error": null,
-   "seconds": 1.4
+   "seconds": 1.82
   },
   {
    "company": "Hex Trust",
@@ -909,7 +919,7 @@
    "ok": true,
    "jobs": 36,
    "error": null,
-   "seconds": 0.14
+   "seconds": 0.21
   },
   {
    "company": "Hiro",
@@ -919,7 +929,7 @@
    "ok": true,
    "jobs": 0,
    "error": null,
-   "seconds": 2.29
+   "seconds": 1.99
   },
   {
    "company": "Hut 8",
@@ -929,7 +939,7 @@
    "ok": true,
    "jobs": 47,
    "error": null,
-   "seconds": 2.59
+   "seconds": 2.37
   },
   {
    "company": "IFT",
@@ -939,7 +949,7 @@
    "ok": true,
    "jobs": 4,
    "error": null,
-   "seconds": 2.99
+   "seconds": 2.59
   },
   {
    "company": "Immutable",
@@ -949,7 +959,7 @@
    "ok": true,
    "jobs": 3,
    "error": null,
-   "seconds": 0.06
+   "seconds": 0.01
   },
   {
    "company": "Impossible Cloud",
@@ -959,7 +969,7 @@
    "ok": true,
    "jobs": 9,
    "error": null,
-   "seconds": 0.55
+   "seconds": 0.5
   },
   {
    "company": "Injective",
@@ -969,7 +979,7 @@
    "ok": true,
    "jobs": 9,
    "error": null,
-   "seconds": 0.91
+   "seconds": 0.93
   },
   {
    "company": "Input Output (IOG)",
@@ -979,7 +989,7 @@
    "ok": true,
    "jobs": 0,
    "error": null,
-   "seconds": 0.09
+   "seconds": 0.1
   },
   {
    "company": "Jito",
@@ -989,7 +999,7 @@
    "ok": true,
    "jobs": 4,
    "error": null,
-   "seconds": 0.95
+   "seconds": 1.53
   },
   {
    "company": "Jump Crypto",
@@ -999,7 +1009,7 @@
    "ok": true,
    "jobs": 2,
    "error": null,
-   "seconds": 2.47
+   "seconds": 2.39
   },
   {
    "company": "Jump Trading",
@@ -1009,7 +1019,7 @@
    "ok": true,
    "jobs": 83,
    "error": null,
-   "seconds": 2.98
+   "seconds": 2.67
   },
   {
    "company": "Kaiko",
@@ -1019,7 +1029,7 @@
    "ok": true,
    "jobs": 2,
    "error": null,
-   "seconds": 0.55
+   "seconds": 0.61
   },
   {
    "company": "Kamino",
@@ -1029,7 +1039,7 @@
    "ok": true,
    "jobs": 7,
    "error": null,
-   "seconds": 1.03
+   "seconds": 1.08
   },
   {
    "company": "Keyrock",
@@ -1039,7 +1049,7 @@
    "ok": true,
    "jobs": 11,
    "error": null,
-   "seconds": 1.15
+   "seconds": 1.57
   },
   {
    "company": "Kiln",
@@ -1049,7 +1059,7 @@
    "ok": true,
    "jobs": 0,
    "error": null,
-   "seconds": 1.49
+   "seconds": 1.85
   },
   {
    "company": "Kraken",
@@ -1059,7 +1069,7 @@
    "ok": true,
    "jobs": 97,
    "error": null,
-   "seconds": 1.99
+   "seconds": 1.84
   },
   {
    "company": "LayerZero Labs",
@@ -1069,7 +1079,7 @@
    "ok": true,
    "jobs": 2,
    "error": null,
-   "seconds": 1.97
+   "seconds": 1.96
   },
   {
    "company": "Ledger",
@@ -1089,7 +1099,7 @@
    "ok": true,
    "jobs": 1,
    "error": null,
-   "seconds": 1.95
+   "seconds": 2.4
   },
   {
    "company": "Lightspark",
@@ -1099,7 +1109,7 @@
    "ok": true,
    "jobs": 8,
    "error": null,
-   "seconds": 2.36
+   "seconds": 2.38
   },
   {
    "company": "Luno",
@@ -1109,7 +1119,7 @@
    "ok": true,
    "jobs": 6,
    "error": null,
-   "seconds": 1.52
+   "seconds": 1.44
   },
   {
    "company": "Luxor Technology",
@@ -1119,7 +1129,7 @@
    "ok": true,
    "jobs": 1,
    "error": null,
-   "seconds": 2.44
+   "seconds": 2.42
   },
   {
    "company": "Magic Eden",
@@ -1129,7 +1139,7 @@
    "ok": true,
    "jobs": 3,
    "error": null,
-   "seconds": 2.45
+   "seconds": 2.84
   },
   {
    "company": "Magic Labs",
@@ -1139,7 +1149,7 @@
    "ok": true,
    "jobs": 0,
    "error": null,
-   "seconds": 1.47
+   "seconds": 1.18
   },
   {
    "company": "Matter Labs",
@@ -1149,7 +1159,7 @@
    "ok": true,
    "jobs": 4,
    "error": null,
-   "seconds": 2.5
+   "seconds": 2.98
   },
   {
    "company": "Merkle Science",
@@ -1159,7 +1169,7 @@
    "ok": true,
    "jobs": 25,
    "error": null,
-   "seconds": 0.07
+   "seconds": 0.14
   },
   {
    "company": "Mesh",
@@ -1169,7 +1179,7 @@
    "ok": true,
    "jobs": 25,
    "error": null,
-   "seconds": 1.44
+   "seconds": 1.01
   },
   {
    "company": "Messari",
@@ -1179,7 +1189,7 @@
    "ok": true,
    "jobs": 0,
    "error": null,
-   "seconds": 1.55
+   "seconds": 1.49
   },
   {
    "company": "MoonPay",
@@ -1189,7 +1199,7 @@
    "ok": true,
    "jobs": 22,
    "error": null,
-   "seconds": 0.3
+   "seconds": 0.03
   },
   {
    "company": "Morpho",
@@ -1199,7 +1209,7 @@
    "ok": true,
    "jobs": 13,
    "error": null,
-   "seconds": 2.15
+   "seconds": 2.39
   },
   {
    "company": "Mysten Labs",
@@ -1209,7 +1219,7 @@
    "ok": true,
    "jobs": 9,
    "error": null,
-   "seconds": 2.5
+   "seconds": 2.82
   },
   {
    "company": "NEAR Foundation",
@@ -1219,7 +1229,7 @@
    "ok": true,
    "jobs": 0,
    "error": null,
-   "seconds": 1.5
+   "seconds": 1.12
   },
   {
    "company": "Nethermind",
@@ -1229,7 +1239,7 @@
    "ok": true,
    "jobs": 2,
    "error": null,
-   "seconds": 2.5
+   "seconds": 2.95
   },
   {
    "company": "Nimbus",
@@ -1239,7 +1249,7 @@
    "ok": true,
    "jobs": 0,
    "error": null,
-   "seconds": 1.5
+   "seconds": 1.13
   },
   {
    "company": "NinjaTrader",
@@ -1249,7 +1259,7 @@
    "ok": true,
    "jobs": 0,
    "error": null,
-   "seconds": 1.55
+   "seconds": 1.5
   },
   {
    "company": "Nomic Foundation",
@@ -1259,7 +1269,7 @@
    "ok": true,
    "jobs": 1,
    "error": null,
-   "seconds": 2.45
+   "seconds": 2.57
   },
   {
    "company": "Nomina",
@@ -1269,7 +1279,7 @@
    "ok": true,
    "jobs": 2,
    "error": null,
-   "seconds": 1.55
+   "seconds": 1.51
   },
   {
    "company": "Notabene",
@@ -1279,7 +1289,7 @@
    "ok": true,
    "jobs": 6,
    "error": null,
-   "seconds": 2.45
+   "seconds": 2.49
   },
   {
    "company": "Numeus",
@@ -1289,7 +1299,7 @@
    "ok": true,
    "jobs": 1,
    "error": null,
-   "seconds": 1.54
+   "seconds": 1.53
   },
   {
    "company": "Obol",
@@ -1299,7 +1309,7 @@
    "ok": true,
    "jobs": 0,
    "error": null,
-   "seconds": 0.07
+   "seconds": 0.01
   },
   {
    "company": "Offchain Labs",
@@ -1309,7 +1319,7 @@
    "ok": true,
    "jobs": 11,
    "error": null,
-   "seconds": 0.5
+   "seconds": 0.51
   },
   {
    "company": "OKX",
@@ -1319,7 +1329,7 @@
    "ok": true,
    "jobs": 386,
    "error": null,
-   "seconds": 1.98
+   "seconds": 1.95
   },
   {
    "company": "Ondo Finance",
@@ -1329,7 +1339,7 @@
    "ok": true,
    "jobs": 21,
    "error": null,
-   "seconds": 2.01
+   "seconds": 1.62
   },
   {
    "company": "OP Labs",
@@ -1339,7 +1349,7 @@
    "ok": true,
    "jobs": 5,
    "error": null,
-   "seconds": 1.88
+   "seconds": 1.99
   },
   {
    "company": "OpenSea",
@@ -1349,7 +1359,7 @@
    "ok": true,
    "jobs": 2,
    "error": null,
-   "seconds": 2.0
+   "seconds": 2.5
   },
   {
    "company": "OpenZeppelin",
@@ -1359,7 +1369,7 @@
    "ok": true,
    "jobs": 6,
    "error": null,
-   "seconds": 2.0
+   "seconds": 1.55
   },
   {
    "company": "Orca",
@@ -1369,7 +1379,7 @@
    "ok": true,
    "jobs": 1,
    "error": null,
-   "seconds": 2.0
+   "seconds": 2.34
   },
   {
    "company": "Orderly",
@@ -1379,7 +1389,7 @@
    "ok": true,
    "jobs": 14,
    "error": null,
-   "seconds": 2.0
+   "seconds": 1.66
   },
   {
    "company": "Paradigm",
@@ -1389,7 +1399,7 @@
    "ok": true,
    "jobs": 6,
    "error": null,
-   "seconds": 2.0
+   "seconds": 1.93
   },
   {
    "company": "Parity Technologies",
@@ -1399,7 +1409,7 @@
    "ok": true,
    "jobs": 0,
    "error": null,
-   "seconds": 2.02
+   "seconds": 2.49
   },
   {
    "company": "Paxos",
@@ -1409,7 +1419,7 @@
    "ok": true,
    "jobs": 25,
    "error": null,
-   "seconds": 2.49
+   "seconds": 2.87
   },
   {
    "company": "Paxos Labs",
@@ -1419,7 +1429,7 @@
    "ok": true,
    "jobs": 7,
    "error": null,
-   "seconds": 2.97
+   "seconds": 3.08
   },
   {
    "company": "Payward",
@@ -1429,7 +1439,7 @@
    "ok": true,
    "jobs": 4,
    "error": null,
-   "seconds": 3.04
+   "seconds": 3.47
   },
   {
    "company": "Phantom",
@@ -1439,7 +1449,7 @@
    "ok": true,
    "jobs": 16,
    "error": null,
-   "seconds": 3.45
+   "seconds": 3.37
   },
   {
    "company": "Plasma",
@@ -1449,7 +1459,7 @@
    "ok": true,
    "jobs": 4,
    "error": null,
-   "seconds": 3.5
+   "seconds": 3.76
   },
   {
    "company": "Polygon Labs",
@@ -1459,7 +1469,7 @@
    "ok": true,
    "jobs": 7,
    "error": null,
-   "seconds": 3.95
+   "seconds": 4.0
   },
   {
    "company": "Polymarket",
@@ -1479,17 +1489,7 @@
    "ok": true,
    "jobs": 2,
    "error": null,
-   "seconds": 4.0
-  },
-  {
-   "company": "Pyth Network",
-   "slug": "pyth-network",
-   "ats": "ashby",
-   "token": "pythnetwork",
-   "ok": true,
-   "jobs": 0,
-   "error": null,
-   "seconds": 4.0
+   "seconds": 3.92
   },
   {
    "company": "QuickNode",
@@ -1499,7 +1499,7 @@
    "ok": true,
    "jobs": 2,
    "error": null,
-   "seconds": 3.97
+   "seconds": 3.92
   },
   {
    "company": "Rain",
@@ -1509,7 +1509,7 @@
    "ok": true,
    "jobs": 46,
    "error": null,
-   "seconds": 3.98
+   "seconds": 3.91
   },
   {
    "company": "Recall",
@@ -1519,7 +1519,7 @@
    "ok": true,
    "jobs": 2,
    "error": null,
-   "seconds": 0.06
+   "seconds": 0.04
   },
   {
    "company": "Ripple",
@@ -1539,7 +1539,7 @@
    "ok": true,
    "jobs": 0,
    "error": null,
-   "seconds": 3.5
+   "seconds": 3.57
   },
   {
    "company": "Ritual",
@@ -1549,7 +1549,7 @@
    "ok": true,
    "jobs": 15,
    "error": null,
-   "seconds": 0.42
+   "seconds": 0.41
   },
   {
    "company": "Robinhood",
@@ -1559,7 +1559,7 @@
    "ok": true,
    "jobs": 162,
    "error": null,
-   "seconds": 0.69
+   "seconds": 0.74
   },
   {
    "company": "RWA.xyz",
@@ -1569,7 +1569,7 @@
    "ok": true,
    "jobs": 2,
    "error": null,
-   "seconds": 3.44
+   "seconds": 3.55
   },
   {
    "company": "Sahara AI",
@@ -1579,7 +1579,7 @@
    "ok": true,
    "jobs": 3,
    "error": null,
-   "seconds": 3.5
+   "seconds": 3.58
   },
   {
    "company": "SatoshiLabs",
@@ -1589,7 +1589,7 @@
    "ok": true,
    "jobs": 4,
    "error": null,
-   "seconds": 3.8
+   "seconds": 3.84
   },
   {
    "company": "Securitize",
@@ -1599,7 +1599,7 @@
    "ok": true,
    "jobs": 8,
    "error": null,
-   "seconds": 0.05
+   "seconds": 0.04
   },
   {
    "company": "Sei Labs",
@@ -1609,7 +1609,7 @@
    "ok": true,
    "jobs": 8,
    "error": null,
-   "seconds": 4.02
+   "seconds": 3.95
   },
   {
    "company": "Serotonin",
@@ -1619,7 +1619,7 @@
    "ok": true,
    "jobs": 2,
    "error": null,
-   "seconds": 0.26
+   "seconds": 5.01
   },
   {
    "company": "Sky Mavis",
@@ -1629,7 +1629,7 @@
    "ok": true,
    "jobs": 5,
    "error": null,
-   "seconds": 3.73
+   "seconds": 3.58
   },
   {
    "company": "Socket",
@@ -1639,7 +1639,7 @@
    "ok": true,
    "jobs": 1,
    "error": null,
-   "seconds": 0.05
+   "seconds": 0.04
   },
   {
    "company": "Solana Foundation",
@@ -1649,7 +1649,7 @@
    "ok": true,
    "jobs": 8,
    "error": null,
-   "seconds": 3.94
+   "seconds": 3.55
   },
   {
    "company": "Sound.xyz",
@@ -1659,7 +1659,7 @@
    "ok": true,
    "jobs": 2,
    "error": null,
-   "seconds": 3.98
+   "seconds": 3.5
   },
   {
    "company": "SSV Labs",
@@ -1669,7 +1669,7 @@
    "ok": true,
    "jobs": 0,
    "error": null,
-   "seconds": 0.05
+   "seconds": 0.08
   },
   {
    "company": "Stakefish",
@@ -1679,7 +1679,7 @@
    "ok": true,
    "jobs": 17,
    "error": null,
-   "seconds": 0.16
+   "seconds": 0.13
   },
   {
    "company": "Starknet Foundation",
@@ -1689,7 +1689,7 @@
    "ok": true,
    "jobs": 3,
    "error": null,
-   "seconds": 3.79
+   "seconds": 3.2
   },
   {
    "company": "Stellar Development Foundation",
@@ -1699,7 +1699,7 @@
    "ok": true,
    "jobs": 18,
    "error": null,
-   "seconds": 4.0
+   "seconds": 3.42
   },
   {
    "company": "Strike",
@@ -1709,7 +1709,7 @@
    "ok": true,
    "jobs": 4,
    "error": null,
-   "seconds": 0.05
+   "seconds": 0.04
   },
   {
    "company": "Stripe",
@@ -1719,7 +1719,7 @@
    "ok": true,
    "jobs": 771,
    "error": null,
-   "seconds": 1.09
+   "seconds": 0.88
   },
   {
    "company": "Succinct",
@@ -1729,7 +1729,7 @@
    "ok": true,
    "jobs": 1,
    "error": null,
-   "seconds": 3.5
+   "seconds": 3.11
   },
   {
    "company": "Sui Foundation",
@@ -1739,7 +1739,7 @@
    "ok": true,
    "jobs": 0,
    "error": null,
-   "seconds": 3.43
+   "seconds": 3.13
   },
   {
    "company": "Superstate",
@@ -1749,7 +1749,7 @@
    "ok": true,
    "jobs": 3,
    "error": null,
-   "seconds": 0.06
+   "seconds": 0.02
   },
   {
    "company": "SwissBorg",
@@ -1759,7 +1759,7 @@
    "ok": true,
    "jobs": 8,
    "error": null,
-   "seconds": 0.51
+   "seconds": 0.5
   },
   {
    "company": "Swissquote",
@@ -1769,7 +1769,7 @@
    "ok": true,
    "jobs": 33,
    "error": null,
-   "seconds": 0.35
+   "seconds": 0.25
   },
   {
    "company": "Symbiotic",
@@ -1779,7 +1779,7 @@
    "ok": true,
    "jobs": 1,
    "error": null,
-   "seconds": 3.39
+   "seconds": 3.02
   },
   {
    "company": "Syndica",
@@ -1789,7 +1789,7 @@
    "ok": true,
    "jobs": 4,
    "error": null,
-   "seconds": 3.66
+   "seconds": 3.26
   },
   {
    "company": "Talos",
@@ -1799,7 +1799,7 @@
    "ok": true,
    "jobs": 19,
    "error": null,
-   "seconds": 4.04
+   "seconds": 3.42
   },
   {
    "company": "TaxBit",
@@ -1809,7 +1809,7 @@
    "ok": true,
    "jobs": 9,
    "error": null,
-   "seconds": 0.06
+   "seconds": 0.05
   },
   {
    "company": "Tenderly",
@@ -1819,7 +1819,7 @@
    "ok": true,
    "jobs": 3,
    "error": null,
-   "seconds": 3.94
+   "seconds": 3.86
   },
   {
    "company": "Tether",
@@ -1829,7 +1829,7 @@
    "ok": true,
    "jobs": 191,
    "error": null,
-   "seconds": 0.76
+   "seconds": 0.71
   },
   {
    "company": "The Block",
@@ -1839,7 +1839,7 @@
    "ok": true,
    "jobs": 0,
    "error": null,
-   "seconds": 0.17
+   "seconds": 0.01
   },
   {
    "company": "Toku",
@@ -1859,7 +1859,7 @@
    "ok": true,
    "jobs": 4,
    "error": null,
-   "seconds": 3.25
+   "seconds": 3.29
   },
   {
    "company": "TRM Labs",
@@ -1869,7 +1869,7 @@
    "ok": true,
    "jobs": 115,
    "error": null,
-   "seconds": 3.59
+   "seconds": 3.49
   },
   {
    "company": "Trust Wallet",
@@ -1879,7 +1879,7 @@
    "ok": true,
    "jobs": 11,
    "error": null,
-   "seconds": 3.83
+   "seconds": 3.89
   },
   {
    "company": "Turnkey",
@@ -1889,7 +1889,7 @@
    "ok": true,
    "jobs": 13,
    "error": null,
-   "seconds": 4.0
+   "seconds": 3.88
   },
   {
    "company": "Uniswap Labs",
@@ -1899,7 +1899,7 @@
    "ok": true,
    "jobs": 8,
    "error": null,
-   "seconds": 3.89
+   "seconds": 3.88
   },
   {
    "company": "WalletConnect",
@@ -1909,7 +1909,7 @@
    "ok": true,
    "jobs": 0,
    "error": null,
-   "seconds": 0.12
+   "seconds": 0.13
   },
   {
    "company": "Walrus",
@@ -1919,7 +1919,7 @@
    "ok": true,
    "jobs": 2,
    "error": null,
-   "seconds": 3.88
+   "seconds": 3.77
   },
   {
    "company": "Windranger",
@@ -1929,7 +1929,7 @@
    "ok": true,
    "jobs": 7,
    "error": null,
-   "seconds": 3.96
+   "seconds": 4.0
   },
   {
    "company": "Wintermute",
@@ -1939,7 +1939,7 @@
    "ok": true,
    "jobs": 18,
    "error": null,
-   "seconds": 3.33
+   "seconds": 0.19
   },
   {
    "company": "Wormhole Labs",
@@ -1949,7 +1949,7 @@
    "ok": true,
    "jobs": 6,
    "error": null,
-   "seconds": 3.5
+   "seconds": 3.81
   },
   {
    "company": "Xapo Bank",
@@ -1959,7 +1959,7 @@
    "ok": true,
    "jobs": 3,
    "error": null,
-   "seconds": 0.11
+   "seconds": 0.04
   },
   {
    "company": "Zerion",
@@ -1969,7 +1969,7 @@
    "ok": true,
    "jobs": 1,
    "error": null,
-   "seconds": 0.79
+   "seconds": 0.01
   },
   {
    "company": "ZetaChain",
@@ -1979,7 +1979,7 @@
    "ok": true,
    "jobs": 1,
    "error": null,
-   "seconds": 0.14
+   "seconds": 0.5
   },
   {
    "company": "Zodl",
@@ -1989,7 +1989,7 @@
    "ok": true,
    "jobs": 2,
    "error": null,
-   "seconds": 2.86
+   "seconds": 3.58
   }
  ],
  "boards": [
@@ -2025,8 +2025,8 @@
    "label": "Remotive",
    "home": "https://remotive.com/",
    "ok": true,
-   "items": 17,
-   "kept": 3,
+   "items": 16,
+   "kept": 2,
    "error": null
   },
   {
@@ -2035,7 +2035,7 @@
    "home": "https://himalayas.app/",
    "ok": true,
    "items": 310,
-   "kept": 289,
+   "kept": 290,
    "error": null
   }
  ]
