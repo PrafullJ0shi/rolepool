@@ -1,5 +1,93 @@
 [
  {
+  "company": "Trust Wallet",
+  "from": "HIRING",
+  "to": "STEADY",
+  "at": "2026-11-30T04:33:50Z",
+  "board": "https://jobs.ashbyhq.com/trust-wallet",
+  "why": "H=54.2, open=11, new 7d=1, closed 7d=1, days since a new role=6"
+ },
+ {
+  "company": "Tether",
+  "from": "HIRING",
+  "to": "STEADY",
+  "at": "2026-11-30T04:33:50Z",
+  "board": "https://tether.recruitee.com",
+  "why": "H=90.1, open=168, new 7d=0, closed 7d=11, days since a new role=7"
+ },
+ {
+  "company": "Stellar Development Foundation",
+  "from": "COOLING",
+  "to": "STEADY",
+  "at": "2026-11-30T04:33:50Z",
+  "board": "https://jobs.ashbyhq.com/stellar",
+  "why": "H=-18.4, open=10, new 7d=0, closed 7d=2, days since a new role=12"
+ },
+ {
+  "company": "OpenSea",
+  "from": "HIRING",
+  "to": "STEADY",
+  "at": "2026-11-30T04:33:50Z",
+  "board": "https://jobs.ashbyhq.com/OpenSea",
+  "why": "H=45.6, open=2, new 7d=0, closed 7d=0, days since a new role=7"
+ },
+ {
+  "company": "Luno",
+  "from": "HIRING",
+  "to": "STEADY",
+  "at": "2026-11-30T04:33:50Z",
+  "board": "https://job-boards.greenhouse.io/luno",
+  "why": "H=67.7, open=6, new 7d=1, closed 7d=1, days since a new role=4"
+ },
+ {
+  "company": "Ledger",
+  "from": "HIRING",
+  "to": "STEADY",
+  "at": "2026-11-30T04:33:50Z",
+  "board": "https://jobs.ashbyhq.com/ledger",
+  "why": "H=77.9, open=19, new 7d=1, closed 7d=0, days since a new role=4"
+ },
+ {
+  "company": "Hex Trust",
+  "from": "STEADY",
+  "to": "COOLING",
+  "at": "2026-11-30T04:33:50Z",
+  "board": "https://apply.workable.com/hextrust",
+  "why": "H=-65.3, open=31, new 7d=0, closed 7d=3, days since a new role=13"
+ },
+ {
+  "company": "Harmony",
+  "from": "FROZEN",
+  "to": "CHECK-BOARD",
+  "at": "2026-11-30T04:33:50Z",
+  "board": "https://jobs.lever.co/harmony",
+  "why": "H=-8.2, open=9, new 7d=0, closed 7d=0, days since a new role=971"
+ },
+ {
+  "company": "Digital Currency Group",
+  "from": "STEADY",
+  "to": "FROZEN",
+  "at": "2026-11-30T04:33:50Z",
+  "board": "https://job-boards.greenhouse.io/digitalcurrencygroup",
+  "why": "H=-8.2, open=1, new 7d=0, closed 7d=0, days since a new role=60"
+ },
+ {
+  "company": "BVNK",
+  "from": "HIRING",
+  "to": "STEADY",
+  "at": "2026-11-30T04:33:50Z",
+  "board": "https://job-boards.greenhouse.io/bvnk",
+  "why": "H=84.0, open=43, new 7d=1, closed 7d=3, days since a new role=6"
+ },
+ {
+  "company": "Brave",
+  "from": "HIRING",
+  "to": "STEADY",
+  "at": "2026-11-30T04:33:50Z",
+  "board": "https://job-boards.greenhouse.io/brave",
+  "why": "H=46.6, open=11, new 7d=0, closed 7d=1, days since a new role=7"
+ },
+ {
   "company": "Stellar Development Foundation",
   "from": "STEADY",
   "to": "COOLING",
