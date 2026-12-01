@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased (2026-12-01)
+
+- Documentation update: README title with search terms, Windows PowerShell setup, test result and project structure.
+- Site: canonical URL, Open Graph and Twitter tags, `robots.txt` and `sitemap.xml`.
+
 ## 0.1.0 (2026-11-25)
 
 First version.
