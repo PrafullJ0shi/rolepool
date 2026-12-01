@@ -6,8 +6,8 @@
   </picture>
 </p>
 
-<h3 align="center">Every open crypto role, every role type, swept once a day from the source.</h3>
-<p align="center">Engineering to legal, support to trading. Official ATS feeds and public job-board feeds, one schema, one formula layer, one static site.</p>
+<h1 align="center">Rolepool: a crypto and web3 job board swept daily from official job feeds</h1>
+<p align="center">Every open crypto role, every role type, swept once a day from the source. Engineering to legal, support to trading. Official ATS feeds and public job-board feeds, one schema, one formula layer, one static site.</p>
 
 <p align="center">
   <a href="https://prafullj0shi.github.io/rolepool/"><img alt="Live site" src="https://img.shields.io/badge/live-site-B23A1E?style=flat-square&labelColor=111111"></a>
@@ -212,6 +212,21 @@ G is a heuristic, not a verdict.
 
 ## Run it locally
 
+On Windows (PowerShell), with Python 3.11 or newer:
+
+```powershell
+git clone https://github.com/PrafullJ0shi/rolepool
+cd rolepool
+py -m venv .venv
+.venv\Scripts\Activate.ps1
+pip install -r requirements.txt pytest
+python -m pytest -q                # 103 tests, no network
+python -m app.sweep --limit 20     # quick check on the first 20 boards
+python -m http.server -d site 8000 # then open http://localhost:8000
+```
+
+On macOS or Linux:
+
 ```bash
 python -m venv .venv && . .venv/bin/activate
 pip install -r requirements.txt
@@ -222,7 +237,22 @@ python -m http.server -d site 8000
 python -m app.alerts --dry-run   # print the alert digests
 ```
 
+Test result on 1 Dec 2026: `python -m pytest -q` gave 103 passed, no network used.
+
 Rebuild the board list with `python -m scripts.discover` (plus `python scripts/tidy_companies.py`), the README banner with `python scripts/make_readme_art.py` and the screenshots with `python scripts/screenshots.py`.
+
+## Project structure
+
+```text
+app/        sweep, adapters (app/sources), de-duplication, detection, scoring, feeds, alerts
+data/       companies.yml (boards swept) and the daily JSON outputs
+site/       static board served by GitHub Pages (index.html, js, feeds, data copies)
+scripts/    board discovery, banner and screenshot builders
+tests/      103 offline tests with fixtures
+docs/       banners, screenshots and a copy of the sweep workflow
+```
+
+Also: [DESIGN.md](DESIGN.md), [CHANGELOG.md](CHANGELOG.md), [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Limits
 
@@ -254,6 +284,8 @@ Planned for V2, not shipped. Each item names who it is for and, where it fits, h
 - Inspired by [crypto-jobs-fyi/crawler](https://github.com/crypto-jobs-fyi/crawler) (Apache 2.0). Its public company list seeded the board tokens; no code was copied. This project is independent code under MIT.
 - Listings belong to their employers and to [Cryptocurrency Jobs](https://cryptocurrencyjobs.co/), [CryptoJobsList](https://cryptojobslist.com/), [Himalayas](https://himalayas.app/), [Remote OK](https://remoteok.com/) and [Remotive](https://remotive.com/); every link goes to the original posting.
 - Fonts: [ET Book](https://github.com/edwardtufte/et-book) (MIT) and [IBM Plex Mono](https://github.com/IBM/plex) (OFL). FX: European Central Bank reference rates via [Frankfurter](https://frankfurter.dev/).
+
+Built with AI-assisted coding.
 
 ## License
 
