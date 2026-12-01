@@ -1,5 +1,13 @@
 [
  {
+  "company": "1inch",
+  "from": "CHECK-BOARD",
+  "to": "FROZEN",
+  "at": "2026-12-01T10:24:43Z",
+  "board": "https://jobs.lever.co/1inch",
+  "why": "H=-92.0, open=0, new 7d=0, closed 7d=4, days since a new role=15"
+ },
+ {
   "company": "Wormhole Labs",
   "from": "STEADY",
   "to": "FROZEN",
