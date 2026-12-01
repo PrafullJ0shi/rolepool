@@ -1,5 +1,149 @@
 [
  {
+  "company": "Wormhole Labs",
+  "from": "STEADY",
+  "to": "FROZEN",
+  "at": "2026-12-01T05:17:53Z",
+  "board": "https://jobs.ashbyhq.com/wormholelabs",
+  "why": "H=-10.4, open=6, new 7d=0, closed 7d=0, days since a new role=60"
+ },
+ {
+  "company": "Uniswap Labs",
+  "from": "STEADY",
+  "to": "COOLING",
+  "at": "2026-12-01T05:17:53Z",
+  "board": "https://jobs.ashbyhq.com/uniswap",
+  "why": "H=-25.2, open=8, new 7d=1, closed 7d=1, days since a new role=1"
+ },
+ {
+  "company": "Tether",
+  "from": "STEADY",
+  "to": "HIRING",
+  "at": "2026-12-01T05:17:53Z",
+  "board": "https://tether.recruitee.com",
+  "why": "H=86.7, open=173, new 7d=5, closed 7d=11, days since a new role=1"
+ },
+ {
+  "company": "TaxBit",
+  "from": "STEADY",
+  "to": "COOLING",
+  "at": "2026-12-01T05:17:53Z",
+  "board": "https://job-boards.greenhouse.io/taxbit",
+  "why": "H=-96.4, open=7, new 7d=0, closed 7d=2, days since a new role=49"
+ },
+ {
+  "company": "Talos",
+  "from": "HIRING",
+  "to": "STEADY",
+  "at": "2026-12-01T05:17:53Z",
+  "board": "https://jobs.ashbyhq.com/Talos-Trading",
+  "why": "H=43.7, open=19, new 7d=0, closed 7d=1, days since a new role=7"
+ },
+ {
+  "company": "Robinhood",
+  "from": "STEADY",
+  "to": "HIRING",
+  "at": "2026-12-01T05:17:53Z",
+  "board": "https://job-boards.greenhouse.io/robinhood",
+  "why": "H=45.7, open=27, new 7d=2, closed 7d=2, days since a new role=1"
+ },
+ {
+  "company": "OpenZeppelin",
+  "from": "STEADY",
+  "to": "COOLING",
+  "at": "2026-12-01T05:17:53Z",
+  "board": "https://job-boards.greenhouse.io/openzeppelin",
+  "why": "H=-96.4, open=5, new 7d=0, closed 7d=1, days since a new role=22"
+ },
+ {
+  "company": "Ondo Finance",
+  "from": "HIRING",
+  "to": "STEADY",
+  "at": "2026-12-01T05:17:53Z",
+  "board": "https://job-boards.greenhouse.io/ondofinance",
+  "why": "H=65.0, open=20, new 7d=1, closed 7d=1, days since a new role=6"
+ },
+ {
+  "company": "Notabene",
+  "from": "STEADY",
+  "to": "FROZEN",
+  "at": "2026-12-01T05:17:53Z",
+  "board": "https://jobs.ashbyhq.com/notabene",
+  "why": "H=-96.4, open=3, new 7d=0, closed 7d=3, days since a new role=36"
+ },
+ {
+  "company": "Nethermind",
+  "from": "FROZEN",
+  "to": "STEADY",
+  "at": "2026-12-01T05:17:53Z",
+  "board": "https://jobs.ashbyhq.com/nethermind",
+  "why": "H=96.4, open=3, new 7d=1, closed 7d=0, days since a new role=1"
+ },
+ {
+  "company": "Mesh",
+  "from": "HIRING",
+  "to": "STEADY",
+  "at": "2026-12-01T05:17:53Z",
+  "board": "https://job-boards.greenhouse.io/mesh",
+  "why": "H=-0.4, open=21, new 7d=2, closed 7d=1, days since a new role=6"
+ },
+ {
+  "company": "Jito",
+  "from": "STEADY",
+  "to": "FROZEN",
+  "at": "2026-12-01T05:17:53Z",
+  "board": "https://jobs.ashbyhq.com/jito-labs",
+  "why": "H=-10.4, open=4, new 7d=0, closed 7d=0, days since a new role=60"
+ },
+ {
+  "company": "GSR",
+  "from": "HIRING",
+  "to": "STEADY",
+  "at": "2026-12-01T05:17:53Z",
+  "board": "https://job-boards.greenhouse.io/gsrmarkets",
+  "why": "H=53.4, open=8, new 7d=1, closed 7d=1, days since a new role=3"
+ },
+ {
+  "company": "Douro Labs",
+  "from": "STEADY",
+  "to": "HIRING",
+  "at": "2026-12-01T05:17:53Z",
+  "board": "https://jobs.ashbyhq.com/dourolabs.xyz",
+  "why": "H=74.4, open=3, new 7d=2, closed 7d=0, days since a new role=1"
+ },
+ {
+  "company": "Crypto Finance",
+  "from": "STEADY",
+  "to": "FROZEN",
+  "at": "2026-12-01T05:17:53Z",
+  "board": "https://apply.workable.com/crypto-finance",
+  "why": "H=-96.4, open=2, new 7d=0, closed 7d=1, days since a new role=32"
+ },
+ {
+  "company": "Blockstream",
+  "from": "CHECK-BOARD",
+  "to": "STEADY",
+  "at": "2026-12-01T05:17:53Z",
+  "board": "https://jobs.ashbyhq.com/blockstream",
+  "why": "H=-14.0, open=39, new 7d=0, closed 7d=0, days since a new role=34"
+ },
+ {
+  "company": "Bitfinex",
+  "from": "COOLING",
+  "to": "HIRING",
+  "at": "2026-12-01T05:17:53Z",
+  "board": "https://bitfinex.recruitee.com",
+  "why": "H=70.9, open=30, new 7d=8, closed 7d=1, days since a new role=1"
+ },
+ {
+  "company": "1inch",
+  "from": "COOLING",
+  "to": "CHECK-BOARD",
+  "at": "2026-12-01T05:17:53Z",
+  "board": "https://jobs.lever.co/1inch",
+  "why": "H=-92.0, open=0, new 7d=0, closed 7d=4, days since a new role=15"
+ },
+ {
   "company": "Trust Wallet",
   "from": "HIRING",
   "to": "STEADY",
