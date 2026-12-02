@@ -1,5 +1,125 @@
 [
  {
+  "company": "Wintermute",
+  "from": "COOLING",
+  "to": "HIRING",
+  "at": "2026-12-02T05:21:57Z",
+  "board": "https://jobs.lever.co/wintermute-trading",
+  "why": "H=48.0, open=20, new 7d=2, closed 7d=1, days since a new role=1"
+ },
+ {
+  "company": "SSV Labs",
+  "from": "FROZEN",
+  "to": "STEADY",
+  "at": "2026-12-02T05:21:57Z",
+  "board": "https://job-boards.greenhouse.io/bloxstaking",
+  "why": "H=96.4, open=1, new 7d=1, closed 7d=0, days since a new role=1"
+ },
+ {
+  "company": "Plasma",
+  "from": "HIRING",
+  "to": "STEADY",
+  "at": "2026-12-02T05:21:57Z",
+  "board": "https://jobs.ashbyhq.com/plasma",
+  "why": "H=29.0, open=4, new 7d=1, closed 7d=3, days since a new role=6"
+ },
+ {
+  "company": "Phantom",
+  "from": "STEADY",
+  "to": "HIRING",
+  "at": "2026-12-02T05:21:57Z",
+  "board": "https://jobs.ashbyhq.com/phantom",
+  "why": "H=72.5, open=19, new 7d=3, closed 7d=0, days since a new role=0"
+ },
+ {
+  "company": "Payward",
+  "from": "STEADY",
+  "to": "COOLING",
+  "at": "2026-12-02T05:21:57Z",
+  "board": "https://jobs.ashbyhq.com/payward",
+  "why": "H=-74.0, open=4, new 7d=0, closed 7d=1, days since a new role=7"
+ },
+ {
+  "company": "Ondo Finance",
+  "from": "STEADY",
+  "to": "HIRING",
+  "at": "2026-12-02T05:21:57Z",
+  "board": "https://job-boards.greenhouse.io/ondofinance",
+  "why": "H=72.7, open=23, new 7d=3, closed 7d=1, days since a new role=1"
+ },
+ {
+  "company": "Luxor Technology",
+  "from": "STEADY",
+  "to": "HIRING",
+  "at": "2026-12-02T05:21:57Z",
+  "board": "https://jobs.ashbyhq.com/luxor",
+  "why": "H=65.0, open=2, new 7d=2, closed 7d=1, days since a new role=1"
+ },
+ {
+  "company": "Helius",
+  "from": "STEADY",
+  "to": "HIRING",
+  "at": "2026-12-02T05:21:57Z",
+  "board": "https://jobs.ashbyhq.com/helius",
+  "why": "H=64.8, open=9, new 7d=2, closed 7d=2, days since a new role=1"
+ },
+ {
+  "company": "Grayscale",
+  "from": "STEADY",
+  "to": "FROZEN",
+  "at": "2026-12-02T05:21:57Z",
+  "board": "https://job-boards.greenhouse.io/grayscaleinvestments",
+  "why": "H=-7.8, open=5, new 7d=0, closed 7d=0, days since a new role=60"
+ },
+ {
+  "company": "Gemini",
+  "from": "STEADY",
+  "to": "COOLING",
+  "at": "2026-12-02T05:21:57Z",
+  "board": "https://job-boards.greenhouse.io/gemini",
+  "why": "H=-28.4, open=22, new 7d=0, closed 7d=0, days since a new role=30"
+ },
+ {
+  "company": "Galaxy",
+  "from": "STEADY",
+  "to": "HIRING",
+  "at": "2026-12-02T05:21:57Z",
+  "board": "https://job-boards.greenhouse.io/galaxydigitalservices",
+  "why": "H=65.0, open=49, new 7d=2, closed 7d=5, days since a new role=0"
+ },
+ {
+  "company": "FalconX",
+  "from": "STEADY",
+  "to": "HIRING",
+  "at": "2026-12-02T05:21:57Z",
+  "board": "https://job-boards.greenhouse.io/falconx",
+  "why": "H=64.9, open=16, new 7d=2, closed 7d=0, days since a new role=1"
+ },
+ {
+  "company": "BVNK",
+  "from": "STEADY",
+  "to": "HIRING",
+  "at": "2026-12-02T05:21:57Z",
+  "board": "https://job-boards.greenhouse.io/bvnk",
+  "why": "H=77.5, open=46, new 7d=2, closed 7d=4, days since a new role=1"
+ },
+ {
+  "company": "Animoca Brands",
+  "from": "STEADY",
+  "to": "COOLING",
+  "at": "2026-12-02T05:21:57Z",
+  "board": "https://jobs.lever.co/animocabrands",
+  "why": "H=-63.6, open=11, new 7d=0, closed 7d=1, days since a new role=20"
+ },
+ {
+  "company": "Anchorage Digital",
+  "from": "STEADY",
+  "to": "COOLING",
+  "at": "2026-12-02T05:21:57Z",
+  "board": "https://jobs.lever.co/anchorage",
+  "why": "H=-33.9, open=18, new 7d=0, closed 7d=1, days since a new role=13"
+ },
+ {
   "company": "1inch",
   "from": "CHECK-BOARD",
   "to": "FROZEN",
