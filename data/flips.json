@@ -1,5 +1,157 @@
 [
  {
+  "company": "Zerion",
+  "from": "FROZEN",
+  "to": "CHECK-BOARD",
+  "at": "2026-12-03T05:27:35Z",
+  "board": "https://jobs.lever.co/zerion",
+  "why": "H=0.0, open=0, new 7d=0, closed 7d=0, days since a new role=114"
+ },
+ {
+  "company": "Talos",
+  "from": "STEADY",
+  "to": "HIRING",
+  "at": "2026-12-03T05:27:35Z",
+  "board": "https://jobs.ashbyhq.com/Talos-Trading",
+  "why": "H=28.0, open=20, new 7d=2, closed 7d=2, days since a new role=1"
+ },
+ {
+  "company": "Solana Foundation",
+  "from": "STEADY",
+  "to": "COOLING",
+  "at": "2026-12-03T05:27:35Z",
+  "board": "https://jobs.ashbyhq.com/Solana Foundation",
+  "why": "H=-79.4, open=6, new 7d=1, closed 7d=2, days since a new role=3"
+ },
+ {
+  "company": "Robinhood",
+  "from": "HIRING",
+  "to": "STEADY",
+  "at": "2026-12-03T05:27:35Z",
+  "board": "https://job-boards.greenhouse.io/robinhood",
+  "why": "H=21.8, open=28, new 7d=2, closed 7d=0, days since a new role=2"
+ },
+ {
+  "company": "Ripple",
+  "from": "HIRING",
+  "to": "STEADY",
+  "at": "2026-12-03T05:27:35Z",
+  "board": "https://job-boards.greenhouse.io/ripple",
+  "why": "H=42.4, open=76, new 7d=1, closed 7d=9, days since a new role=2"
+ },
+ {
+  "company": "Payward",
+  "from": "COOLING",
+  "to": "HIRING",
+  "at": "2026-12-03T05:27:35Z",
+  "board": "https://jobs.ashbyhq.com/payward",
+  "why": "H=72.1, open=51, new 7d=3, closed 7d=2, days since a new role=1"
+ },
+ {
+  "company": "MoonPay",
+  "from": "STEADY",
+  "to": "COOLING",
+  "at": "2026-12-03T05:27:35Z",
+  "board": "https://jobs.lever.co/moonpay",
+  "why": "H=-49.0, open=19, new 7d=0, closed 7d=3, days since a new role=7"
+ },
+ {
+  "company": "Mesh",
+  "from": "STEADY",
+  "to": "HIRING",
+  "at": "2026-12-03T05:27:35Z",
+  "board": "https://job-boards.greenhouse.io/mesh",
+  "why": "H=53.0, open=24, new 7d=3, closed 7d=0, days since a new role=0"
+ },
+ {
+  "company": "Matter Labs",
+  "from": "HIRING",
+  "to": "STEADY",
+  "at": "2026-12-03T05:27:35Z",
+  "board": "https://jobs.ashbyhq.com/matter-labs",
+  "why": "H=39.2, open=4, new 7d=0, closed 7d=0, days since a new role=7"
+ },
+ {
+  "company": "Lightspark",
+  "from": "STEADY",
+  "to": "COOLING",
+  "at": "2026-12-03T05:27:35Z",
+  "board": "https://jobs.ashbyhq.com/lightspark",
+  "why": "H=-80.0, open=7, new 7d=0, closed 7d=1, days since a new role=13"
+ },
+ {
+  "company": "Gemini",
+  "from": "COOLING",
+  "to": "FROZEN",
+  "at": "2026-12-03T05:27:35Z",
+  "board": "https://job-boards.greenhouse.io/gemini",
+  "why": "H=-96.4, open=11, new 7d=0, closed 7d=11, days since a new role=31"
+ },
+ {
+  "company": "Coins.ph",
+  "from": "HIRING",
+  "to": "STEADY",
+  "at": "2026-12-03T05:27:35Z",
+  "board": "https://jobs.lever.co/coins",
+  "why": "H=11.3, open=90, new 7d=3, closed 7d=2, days since a new role=2"
+ },
+ {
+  "company": "CoinGecko",
+  "from": "STEADY",
+  "to": "HIRING",
+  "at": "2026-12-03T05:27:35Z",
+  "board": "https://jobs.lever.co/coingecko",
+  "why": "H=71.5, open=8, new 7d=2, closed 7d=0, days since a new role=1"
+ },
+ {
+  "company": "Blockworks",
+  "from": "STEADY",
+  "to": "COOLING",
+  "at": "2026-12-03T05:27:35Z",
+  "board": "https://jobs.ashbyhq.com/Blockworks",
+  "why": "H=-92.6, open=3, new 7d=0, closed 7d=1, days since a new role=16"
+ },
+ {
+  "company": "Block",
+  "from": "STEADY",
+  "to": "COOLING",
+  "at": "2026-12-03T05:27:35Z",
+  "board": "https://job-boards.greenhouse.io/block",
+  "why": "H=-72.8, open=14, new 7d=0, closed 7d=1, days since a new role=24"
+ },
+ {
+  "company": "Bastion",
+  "from": "STEADY",
+  "to": "COOLING",
+  "at": "2026-12-03T05:27:35Z",
+  "board": "https://jobs.ashbyhq.com/Bastion",
+  "why": "H=-94.1, open=5, new 7d=0, closed 7d=1, days since a new role=34"
+ },
+ {
+  "company": "Anchorage Digital",
+  "from": "COOLING",
+  "to": "STEADY",
+  "at": "2026-12-03T05:27:35Z",
+  "board": "https://jobs.lever.co/anchorage",
+  "why": "H=12.9, open=18, new 7d=1, closed 7d=1, days since a new role=0"
+ },
+ {
+  "company": "Anagram",
+  "from": "COOLING",
+  "to": "STEADY",
+  "at": "2026-12-03T05:27:35Z",
+  "board": "https://jobs.ashbyhq.com/anagram",
+  "why": "H=-11.6, open=1, new 7d=0, closed 7d=0, days since a new role=13"
+ },
+ {
+  "company": "Allium",
+  "from": "STEADY",
+  "to": "COOLING",
+  "at": "2026-12-03T05:27:35Z",
+  "board": "https://jobs.ashbyhq.com/allium",
+  "why": "H=-89.2, open=10, new 7d=1, closed 7d=4, days since a new role=1"
+ },
+ {
   "company": "Wintermute",
   "from": "COOLING",
   "to": "HIRING",
