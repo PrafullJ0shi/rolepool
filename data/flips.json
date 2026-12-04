@@ -1,6 +1,174 @@
 [
  {
   "company": "Zerion",
+  "from": "CHECK-BOARD",
+  "to": "FROZEN",
+  "at": "2026-12-04T04:31:44Z",
+  "board": "https://jobs.lever.co/zerion",
+  "why": "H=-96.4, open=0, new 7d=0, closed 7d=1, days since a new role=115"
+ },
+ {
+  "company": "Talos",
+  "from": "HIRING",
+  "to": "STEADY",
+  "at": "2026-12-04T04:31:44Z",
+  "board": "https://jobs.ashbyhq.com/Talos-Trading",
+  "why": "H=22.6, open=20, new 7d=2, closed 7d=2, days since a new role=2"
+ },
+ {
+  "company": "SwissBorg",
+  "from": "STEADY",
+  "to": "COOLING",
+  "at": "2026-12-04T04:31:44Z",
+  "board": "https://jobs.lever.co/swissborg",
+  "why": "H=-54.7, open=8, new 7d=0, closed 7d=1, days since a new role=9"
+ },
+ {
+  "company": "Stripe",
+  "from": "HIRING",
+  "to": "STEADY",
+  "at": "2026-12-04T04:31:44Z",
+  "board": "https://job-boards.greenhouse.io/stripe",
+  "why": "H=16.6, open=44, new 7d=3, closed 7d=5, days since a new role=1"
+ },
+ {
+  "company": "Stellar Development Foundation",
+  "from": "STEADY",
+  "to": "HIRING",
+  "at": "2026-12-04T04:31:44Z",
+  "board": "https://jobs.ashbyhq.com/stellar",
+  "why": "H=57.2, open=12, new 7d=3, closed 7d=1, days since a new role=1"
+ },
+ {
+  "company": "Starknet Foundation",
+  "from": "FROZEN",
+  "to": "STEADY",
+  "at": "2026-12-04T04:31:44Z",
+  "board": "https://jobs.ashbyhq.com/starknetfoundation",
+  "why": "H=96.4, open=4, new 7d=1, closed 7d=0, days since a new role=1"
+ },
+ {
+  "company": "Ripple",
+  "from": "STEADY",
+  "to": "HIRING",
+  "at": "2026-12-04T04:31:44Z",
+  "board": "https://job-boards.greenhouse.io/ripple",
+  "why": "H=39.7, open=80, new 7d=4, closed 7d=7, days since a new role=1"
+ },
+ {
+  "company": "Polymarket",
+  "from": "STEADY",
+  "to": "COOLING",
+  "at": "2026-12-04T04:31:44Z",
+  "board": "https://jobs.ashbyhq.com/polymarket",
+  "why": "H=-69.8, open=29, new 7d=1, closed 7d=6, days since a new role=3"
+ },
+ {
+  "company": "Morpho",
+  "from": "STEADY",
+  "to": "COOLING",
+  "at": "2026-12-04T04:31:44Z",
+  "board": "https://jobs.ashbyhq.com/morpho",
+  "why": "H=-57.2, open=12, new 7d=0, closed 7d=1, days since a new role=7"
+ },
+ {
+  "company": "Immutable",
+  "from": "STEADY",
+  "to": "COOLING",
+  "at": "2026-12-04T04:31:44Z",
+  "board": "https://jobs.lever.co/immutable",
+  "why": "H=-96.4, open=3, new 7d=0, closed 7d=2, days since a new role=43"
+ },
+ {
+  "company": "Hut 8",
+  "from": "STEADY",
+  "to": "COOLING",
+  "at": "2026-12-04T04:31:44Z",
+  "board": "https://job-boards.greenhouse.io/hut8",
+  "why": "H=-59.1, open=7, new 7d=0, closed 7d=1, days since a new role=15"
+ },
+ {
+  "company": "Helius",
+  "from": "HIRING",
+  "to": "STEADY",
+  "at": "2026-12-04T04:31:44Z",
+  "board": "https://jobs.ashbyhq.com/helius",
+  "why": "H=22.2, open=8, new 7d=2, closed 7d=3, days since a new role=3"
+ },
+ {
+  "company": "Gauntlet",
+  "from": "STEADY",
+  "to": "COOLING",
+  "at": "2026-12-04T04:31:44Z",
+  "board": "https://jobs.lever.co/gauntlet",
+  "why": "H=-96.4, open=3, new 7d=0, closed 7d=1, days since a new role=28"
+ },
+ {
+  "company": "Copper",
+  "from": "FROZEN",
+  "to": "STEADY",
+  "at": "2026-12-04T04:31:44Z",
+  "board": "https://job-boards.greenhouse.io/copperco",
+  "why": "H=96.4, open=1, new 7d=1, closed 7d=0, days since a new role=1"
+ },
+ {
+  "company": "Casa",
+  "from": "FROZEN",
+  "to": "CHECK-BOARD",
+  "at": "2026-12-04T04:31:44Z",
+  "board": "https://job-boards.greenhouse.io/casa",
+  "why": "H=-96.4, open=0, new 7d=0, closed 7d=1, days since a new role=14"
+ },
+ {
+  "company": "Blockchain.com",
+  "from": "HIRING",
+  "to": "STEADY",
+  "at": "2026-12-04T04:31:44Z",
+  "board": "https://job-boards.greenhouse.io/blockchain",
+  "why": "H=20.8, open=36, new 7d=0, closed 7d=3, days since a new role=7"
+ },
+ {
+  "company": "Bitpanda",
+  "from": "HIRING",
+  "to": "STEADY",
+  "at": "2026-12-04T04:31:44Z",
+  "board": "https://job-boards.greenhouse.io/bitpanda",
+  "why": "H=-0.6, open=30, new 7d=5, closed 7d=13, days since a new role=2"
+ },
+ {
+  "company": "B2C2",
+  "from": "STEADY",
+  "to": "COOLING",
+  "at": "2026-12-04T04:31:44Z",
+  "board": "https://job-boards.greenhouse.io/b2c2",
+  "why": "H=-96.4, open=5, new 7d=0, closed 7d=2, days since a new role=9"
+ },
+ {
+  "company": "Animoca Brands",
+  "from": "COOLING",
+  "to": "STEADY",
+  "at": "2026-12-04T04:31:44Z",
+  "board": "https://jobs.lever.co/animocabrands",
+  "why": "H=-23.3, open=11, new 7d=0, closed 7d=1, days since a new role=22"
+ },
+ {
+  "company": "Anchorage Digital",
+  "from": "STEADY",
+  "to": "COOLING",
+  "at": "2026-12-04T04:31:44Z",
+  "board": "https://jobs.lever.co/anchorage",
+  "why": "H=-72.1, open=14, new 7d=1, closed 7d=4, days since a new role=1"
+ },
+ {
+  "company": "Alchemy",
+  "from": "STEADY",
+  "to": "COOLING",
+  "at": "2026-12-04T04:31:44Z",
+  "board": "https://jobs.ashbyhq.com/alchemy",
+  "why": "H=-66.7, open=15, new 7d=0, closed 7d=1, days since a new role=29"
+ },
+ {
+  "company": "Zerion",
   "from": "FROZEN",
   "to": "CHECK-BOARD",
   "at": "2026-12-03T05:27:35Z",
