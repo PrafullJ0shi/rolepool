@@ -1,5 +1,117 @@
 [
  {
+  "company": "Wintermute",
+  "from": "HIRING",
+  "to": "STEADY",
+  "at": "2026-12-05T04:19:37Z",
+  "board": "https://jobs.lever.co/wintermute-trading",
+  "why": "H=23.0, open=20, new 7d=3, closed 7d=1, days since a new role=4"
+ },
+ {
+  "company": "Trust Wallet",
+  "from": "STEADY",
+  "to": "COOLING",
+  "at": "2026-12-05T04:19:37Z",
+  "board": "https://jobs.ashbyhq.com/trust-wallet",
+  "why": "H=-57.0, open=9, new 7d=0, closed 7d=2, days since a new role=11"
+ },
+ {
+  "company": "Tenderly",
+  "from": "STEADY",
+  "to": "COOLING",
+  "at": "2026-12-05T04:19:37Z",
+  "board": "https://jobs.ashbyhq.com/tenderly",
+  "why": "H=-91.8, open=2, new 7d=0, closed 7d=1, days since a new role=17"
+ },
+ {
+  "company": "Securitize",
+  "from": "STEADY",
+  "to": "COOLING",
+  "at": "2026-12-05T04:19:37Z",
+  "board": "https://job-boards.greenhouse.io/securitize",
+  "why": "H=-29.0, open=8, new 7d=1, closed 7d=2, days since a new role=5"
+ },
+ {
+  "company": "Mesh",
+  "from": "HIRING",
+  "to": "STEADY",
+  "at": "2026-12-05T04:19:37Z",
+  "board": "https://job-boards.greenhouse.io/mesh",
+  "why": "H=10.2, open=24, new 7d=4, closed 7d=3, days since a new role=1"
+ },
+ {
+  "company": "Luxor Technology",
+  "from": "HIRING",
+  "to": "STEADY",
+  "at": "2026-12-05T04:19:37Z",
+  "board": "https://jobs.ashbyhq.com/luxor",
+  "why": "H=23.6, open=2, new 7d=3, closed 7d=2, days since a new role=2"
+ },
+ {
+  "company": "Luno",
+  "from": "STEADY",
+  "to": "HIRING",
+  "at": "2026-12-05T04:19:37Z",
+  "board": "https://job-boards.greenhouse.io/luno",
+  "why": "H=66.1, open=9, new 7d=3, closed 7d=0, days since a new role=1"
+ },
+ {
+  "company": "LI.FI",
+  "from": "STEADY",
+  "to": "CHECK-BOARD",
+  "at": "2026-12-05T04:19:37Z",
+  "board": "https://jobs.ashbyhq.com/li.fi",
+  "why": "H=-96.4, open=0, new 7d=0, closed 7d=1, days since a new role=25"
+ },
+ {
+  "company": "Galaxy",
+  "from": "HIRING",
+  "to": "STEADY",
+  "at": "2026-12-05T04:19:37Z",
+  "board": "https://job-boards.greenhouse.io/galaxydigitalservices",
+  "why": "H=22.9, open=49, new 7d=2, closed 7d=3, days since a new role=3"
+ },
+ {
+  "company": "Fireblocks",
+  "from": "HIRING",
+  "to": "STEADY",
+  "at": "2026-12-05T04:19:37Z",
+  "board": "https://job-boards.greenhouse.io/fireblocks",
+  "why": "H=20.7, open=33, new 7d=2, closed 7d=5, days since a new role=4"
+ },
+ {
+  "company": "Douro Labs",
+  "from": "HIRING",
+  "to": "STEADY",
+  "at": "2026-12-05T04:19:37Z",
+  "board": "https://jobs.ashbyhq.com/dourolabs.xyz",
+  "why": "H=-19.8, open=3, new 7d=2, closed 7d=2, days since a new role=1"
+ },
+ {
+  "company": "Consensys",
+  "from": "STEADY",
+  "to": "COOLING",
+  "at": "2026-12-05T04:19:37Z",
+  "board": "https://jobs.ashbyhq.com/consensys",
+  "why": "H=-91.0, open=4, new 7d=0, closed 7d=1, days since a new role=16"
+ },
+ {
+  "company": "Casa",
+  "from": "CHECK-BOARD",
+  "to": "FROZEN",
+  "at": "2026-12-05T04:19:37Z",
+  "board": "https://job-boards.greenhouse.io/casa",
+  "why": "H=-53.6, open=0, new 7d=0, closed 7d=1, days since a new role=15"
+ },
+ {
+  "company": "Bitpanda",
+  "from": "STEADY",
+  "to": "COOLING",
+  "at": "2026-12-05T04:19:37Z",
+  "board": "https://job-boards.greenhouse.io/bitpanda",
+  "why": "H=-46.0, open=25, new 7d=5, closed 7d=16, days since a new role=3"
+ },
+ {
   "company": "Zerion",
   "from": "CHECK-BOARD",
   "to": "FROZEN",
