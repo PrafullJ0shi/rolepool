@@ -1,39 +1,39 @@
 {
  "brand": "Rolepool",
- "swept_at": "2026-12-05T04:19:37Z",
- "duration_s": 67.9,
+ "swept_at": "2026-12-06T04:12:46Z",
+ "duration_s": 61.7,
  "fx": "ECB 2026-12-04",
- "jobs": 3404,
- "jobs_ats": 3114,
- "jobs_boards": 290,
+ "jobs": 3389,
+ "jobs_ats": 3110,
+ "jobs_boards": 279,
  "companies": 199,
  "companies_ok": 197,
  "companies_failed": 2,
  "companies_with_jobs": 162,
- "employers_total": 311,
- "opened": 70,
- "closed": 91,
- "reopened": 9,
+ "employers_total": 306,
+ "opened": 12,
+ "closed": 27,
+ "reopened": 2,
  "dedupe": {
-  "ats_exact": 157,
-  "board_into_ats": 152,
+  "ats_exact": 158,
+  "board_into_ats": 154,
   "board_exact": 0
  },
  "by_source": {
-  "greenhouse": 1636,
+  "greenhouse": 1635,
   "ashby": 830,
-  "lever": 379,
-  "board:himalayas": 226,
+  "lever": 376,
+  "board:himalayas": 213,
   "recruitee": 195,
   "workable": 45,
-  "board:cryptojobslist": 31,
+  "board:cryptojobslist": 34,
   "lever-eu": 29,
   "board:cryptocurrencyjobs": 28,
-  "board:remoteok": 3,
-  "board:remotive": 2
+  "board:remotive": 2,
+  "board:remoteok": 2
  },
- "with_salary": 950,
- "with_posted_date": 3373,
+ "with_salary": 945,
+ "with_posted_date": 3355,
  "boards": [
   {
    "board": "cryptocurrencyjobs",
@@ -58,8 +58,8 @@
    "label": "Remote OK",
    "home": "https://remoteok.com/",
    "ok": true,
-   "items": 5,
-   "kept": 5,
+   "items": 4,
+   "kept": 4,
    "error": null
   },
   {
@@ -67,7 +67,7 @@
    "label": "Remotive",
    "home": "https://remotive.com/",
    "ok": true,
-   "items": 16,
+   "items": 15,
    "kept": 2,
    "error": null
   },
@@ -76,14 +76,14 @@
    "label": "Himalayas",
    "home": "https://himalayas.app/",
    "ok": true,
-   "items": 316,
-   "kept": 289,
+   "items": 304,
+   "kept": 281,
    "error": null
   }
  ],
  "http": {
   "requests": 226,
-  "cache_hits": 150,
+  "cache_hits": 170,
   "errors": 2
  },
  "first_sweep": false,

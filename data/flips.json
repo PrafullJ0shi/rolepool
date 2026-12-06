@@ -1,5 +1,77 @@
 [
  {
+  "company": "Stellar Development Foundation",
+  "from": "HIRING",
+  "to": "STEADY",
+  "at": "2026-12-06T04:12:46Z",
+  "board": "https://jobs.ashbyhq.com/stellar",
+  "why": "H=-2.2, open=12, new 7d=3, closed 7d=2, days since a new role=3"
+ },
+ {
+  "company": "Securitize",
+  "from": "COOLING",
+  "to": "STEADY",
+  "at": "2026-12-06T04:12:46Z",
+  "board": "https://job-boards.greenhouse.io/securitize",
+  "why": "H=-17.1, open=8, new 7d=1, closed 7d=2, days since a new role=6"
+ },
+ {
+  "company": "Phantom",
+  "from": "HIRING",
+  "to": "STEADY",
+  "at": "2026-12-06T04:12:46Z",
+  "board": "https://jobs.ashbyhq.com/phantom",
+  "why": "H=21.1, open=19, new 7d=3, closed 7d=0, days since a new role=4"
+ },
+ {
+  "company": "Ondo Finance",
+  "from": "HIRING",
+  "to": "STEADY",
+  "at": "2026-12-06T04:12:46Z",
+  "board": "https://job-boards.greenhouse.io/ondofinance",
+  "why": "H=20.9, open=23, new 7d=4, closed 7d=2, days since a new role=3"
+ },
+ {
+  "company": "Offchain Labs",
+  "from": "STEADY",
+  "to": "COOLING",
+  "at": "2026-12-06T04:12:46Z",
+  "board": "https://jobs.lever.co/offchainlabs",
+  "why": "H=-91.9, open=8, new 7d=1, closed 7d=4, days since a new role=4"
+ },
+ {
+  "company": "LI.FI",
+  "from": "CHECK-BOARD",
+  "to": "FROZEN",
+  "at": "2026-12-06T04:12:46Z",
+  "board": "https://jobs.ashbyhq.com/li.fi",
+  "why": "H=-59.8, open=0, new 7d=0, closed 7d=1, days since a new role=26"
+ },
+ {
+  "company": "FalconX",
+  "from": "HIRING",
+  "to": "STEADY",
+  "at": "2026-12-06T04:12:46Z",
+  "board": "https://job-boards.greenhouse.io/falconx",
+  "why": "H=20.7, open=16, new 7d=2, closed 7d=0, days since a new role=5"
+ },
+ {
+  "company": "BVNK",
+  "from": "HIRING",
+  "to": "STEADY",
+  "at": "2026-12-06T04:12:46Z",
+  "board": "https://job-boards.greenhouse.io/bvnk",
+  "why": "H=23.4, open=44, new 7d=2, closed 7d=4, days since a new role=5"
+ },
+ {
+  "company": "Bitpanda",
+  "from": "COOLING",
+  "to": "STEADY",
+  "at": "2026-12-06T04:12:46Z",
+  "board": "https://job-boards.greenhouse.io/bitpanda",
+  "why": "H=-23.4, open=25, new 7d=5, closed 7d=16, days since a new role=4"
+ },
+ {
   "company": "Wintermute",
   "from": "HIRING",
   "to": "STEADY",
