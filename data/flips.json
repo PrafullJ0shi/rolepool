@@ -1,5 +1,61 @@
 [
  {
+  "company": "Ripple",
+  "from": "HIRING",
+  "to": "STEADY",
+  "at": "2026-12-07T04:31:49Z",
+  "board": "https://job-boards.greenhouse.io/ripple",
+  "why": "H=24.7, open=82, new 7d=10, closed 7d=11, days since a new role=3"
+ },
+ {
+  "company": "Morpho",
+  "from": "COOLING",
+  "to": "STEADY",
+  "at": "2026-12-07T04:31:49Z",
+  "board": "https://jobs.ashbyhq.com/morpho",
+  "why": "H=-23.9, open=12, new 7d=0, closed 7d=1, days since a new role=10"
+ },
+ {
+  "company": "Magic Eden",
+  "from": "STEADY",
+  "to": "FROZEN",
+  "at": "2026-12-07T04:31:49Z",
+  "board": "https://jobs.ashbyhq.com/magiceden",
+  "why": "H=-93.0, open=2, new 7d=0, closed 7d=1, days since a new role=26"
+ },
+ {
+  "company": "Luxor Technology",
+  "from": "STEADY",
+  "to": "COOLING",
+  "at": "2026-12-07T04:31:49Z",
+  "board": "https://jobs.ashbyhq.com/luxor",
+  "why": "H=-47.2, open=2, new 7d=2, closed 7d=3, days since a new role=4"
+ },
+ {
+  "company": "Hut 8",
+  "from": "COOLING",
+  "to": "STEADY",
+  "at": "2026-12-07T04:31:49Z",
+  "board": "https://job-boards.greenhouse.io/hut8",
+  "why": "H=-24.8, open=7, new 7d=0, closed 7d=1, days since a new role=18"
+ },
+ {
+  "company": "CoinGecko",
+  "from": "HIRING",
+  "to": "STEADY",
+  "at": "2026-12-07T04:31:49Z",
+  "board": "https://jobs.lever.co/coingecko",
+  "why": "H=42.8, open=8, new 7d=1, closed 7d=0, days since a new role=5"
+ },
+ {
+  "company": "Bitfinex",
+  "from": "HIRING",
+  "to": "STEADY",
+  "at": "2026-12-07T04:31:49Z",
+  "board": "https://bitfinex.recruitee.com",
+  "why": "H=34.1, open=30, new 7d=0, closed 7d=0, days since a new role=7"
+ },
+ {
   "company": "Stellar Development Foundation",
   "from": "HIRING",
   "to": "STEADY",
