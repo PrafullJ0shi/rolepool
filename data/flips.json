@@ -1,5 +1,197 @@
 [
  {
+  "company": "Uniswap Labs",
+  "from": "COOLING",
+  "to": "STEADY",
+  "at": "2026-12-08T04:22:54Z",
+  "board": "https://jobs.ashbyhq.com/uniswap",
+  "why": "H=-20.6, open=7, new 7d=0, closed 7d=1, days since a new role=8"
+ },
+ {
+  "company": "TRM Labs",
+  "from": "HIRING",
+  "to": "STEADY",
+  "at": "2026-12-08T04:22:54Z",
+  "board": "https://jobs.ashbyhq.com/trm-labs",
+  "why": "H=1.8, open=105, new 7d=14, closed 7d=29, days since a new role=3"
+ },
+ {
+  "company": "Tether",
+  "from": "HIRING",
+  "to": "STEADY",
+  "at": "2026-12-08T04:22:54Z",
+  "board": "https://tether.recruitee.com",
+  "why": "H=20.7, open=167, new 7d=2, closed 7d=22, days since a new role=0"
+ },
+ {
+  "company": "Solana Foundation",
+  "from": "COOLING",
+  "to": "STEADY",
+  "at": "2026-12-08T04:22:54Z",
+  "board": "https://jobs.ashbyhq.com/Solana Foundation",
+  "why": "H=-24.8, open=6, new 7d=0, closed 7d=1, days since a new role=8"
+ },
+ {
+  "company": "Securitize",
+  "from": "STEADY",
+  "to": "HIRING",
+  "at": "2026-12-08T04:22:54Z",
+  "board": "https://job-boards.greenhouse.io/securitize",
+  "why": "H=33.9, open=10, new 7d=2, closed 7d=1, days since a new role=1"
+ },
+ {
+  "company": "Robinhood",
+  "from": "STEADY",
+  "to": "COOLING",
+  "at": "2026-12-08T04:22:54Z",
+  "board": "https://job-boards.greenhouse.io/robinhood",
+  "why": "H=-31.2, open=27, new 7d=1, closed 7d=2, days since a new role=4"
+ },
+ {
+  "company": "QuickNode",
+  "from": "FROZEN",
+  "to": "STEADY",
+  "at": "2026-12-08T04:22:54Z",
+  "board": "https://jobs.ashbyhq.com/quicknode",
+  "why": "H=96.4, open=3, new 7d=1, closed 7d=0, days since a new role=1"
+ },
+ {
+  "company": "Paradigm",
+  "from": "STEADY",
+  "to": "COOLING",
+  "at": "2026-12-08T04:22:54Z",
+  "board": "https://jobs.ashbyhq.com/paradigm",
+  "why": "H=-96.4, open=6, new 7d=0, closed 7d=1, days since a new role=57"
+ },
+ {
+  "company": "OpenZeppelin",
+  "from": "COOLING",
+  "to": "STEADY",
+  "at": "2026-12-08T04:22:54Z",
+  "board": "https://job-boards.greenhouse.io/openzeppelin",
+  "why": "H=-19.2, open=5, new 7d=0, closed 7d=0, days since a new role=29"
+ },
+ {
+  "company": "OKX",
+  "from": "HIRING",
+  "to": "STEADY",
+  "at": "2026-12-08T04:22:54Z",
+  "board": "https://job-boards.greenhouse.io/OKX",
+  "why": "H=21.3, open=394, new 7d=19, closed 7d=9, days since a new role=1"
+ },
+ {
+  "company": "MoonPay",
+  "from": "COOLING",
+  "to": "STEADY",
+  "at": "2026-12-08T04:22:54Z",
+  "board": "https://jobs.lever.co/moonpay",
+  "why": "H=2.5, open=20, new 7d=2, closed 7d=3, days since a new role=1"
+ },
+ {
+  "company": "Mesh",
+  "from": "STEADY",
+  "to": "COOLING",
+  "at": "2026-12-08T04:22:54Z",
+  "board": "https://job-boards.greenhouse.io/mesh",
+  "why": "H=-27.5, open=23, new 7d=4, closed 7d=4, days since a new role=4"
+ },
+ {
+  "company": "Lightspark",
+  "from": "COOLING",
+  "to": "STEADY",
+  "at": "2026-12-08T04:22:54Z",
+  "board": "https://jobs.ashbyhq.com/lightspark",
+  "why": "H=49.9, open=8, new 7d=1, closed 7d=1, days since a new role=0"
+ },
+ {
+  "company": "Kraken",
+  "from": "HIRING",
+  "to": "STEADY",
+  "at": "2026-12-08T04:22:54Z",
+  "board": "https://jobs.ashbyhq.com/kraken.com",
+  "why": "H=15.2, open=47, new 7d=11, closed 7d=55, days since a new role=1"
+ },
+ {
+  "company": "IFT",
+  "from": "STEADY",
+  "to": "COOLING",
+  "at": "2026-12-08T04:22:54Z",
+  "board": "https://job-boards.greenhouse.io/iftother",
+  "why": "H=-86.9, open=3, new 7d=0, closed 7d=1, days since a new role=15"
+ },
+ {
+  "company": "Hut 8",
+  "from": "STEADY",
+  "to": "COOLING",
+  "at": "2026-12-08T04:22:54Z",
+  "board": "https://job-boards.greenhouse.io/hut8",
+  "why": "H=-78.5, open=6, new 7d=0, closed 7d=4, days since a new role=19"
+ },
+ {
+  "company": "Hashgraph",
+  "from": "STEADY",
+  "to": "FROZEN",
+  "at": "2026-12-08T04:22:54Z",
+  "board": "https://jobs.ashbyhq.com/hashgraph",
+  "why": "H=-96.4, open=2, new 7d=0, closed 7d=1, days since a new role=47"
+ },
+ {
+  "company": "Gemini",
+  "from": "FROZEN",
+  "to": "COOLING",
+  "at": "2026-12-08T04:22:54Z",
+  "board": "https://job-boards.greenhouse.io/gemini",
+  "why": "H=-59.9, open=7, new 7d=1, closed 7d=16, days since a new role=1"
+ },
+ {
+  "company": "Figure",
+  "from": "HIRING",
+  "to": "STEADY",
+  "at": "2026-12-08T04:22:54Z",
+  "board": "https://job-boards.greenhouse.io/figure",
+  "why": "H=3.9, open=26, new 7d=1, closed 7d=6, days since a new role=6"
+ },
+ {
+  "company": "Crypto.com",
+  "from": "HIRING",
+  "to": "STEADY",
+  "at": "2026-12-08T04:22:54Z",
+  "board": "https://jobs.lever.co/crypto",
+  "why": "H=19.4, open=101, new 7d=10, closed 7d=12, days since a new role=0"
+ },
+ {
+  "company": "Coinbase",
+  "from": "HIRING",
+  "to": "STEADY",
+  "at": "2026-12-08T04:22:54Z",
+  "board": "https://job-boards.greenhouse.io/coinbase",
+  "why": "H=20.5, open=225, new 7d=16, closed 7d=25, days since a new role=1"
+ },
+ {
+  "company": "Chainalysis",
+  "from": "HIRING",
+  "to": "STEADY",
+  "at": "2026-12-08T04:22:54Z",
+  "board": "https://jobs.ashbyhq.com/chainalysis-careers",
+  "why": "H=13.3, open=52, new 7d=5, closed 7d=5, days since a new role=4"
+ },
+ {
+  "company": "Blockdaemon",
+  "from": "STEADY",
+  "to": "FROZEN",
+  "at": "2026-12-08T04:22:54Z",
+  "board": "https://jobs.ashbyhq.com/blockdaemon",
+  "why": "H=0.0, open=1, new 7d=0, closed 7d=0, days since a new role=60"
+ },
+ {
+  "company": "Bitpanda",
+  "from": "STEADY",
+  "to": "COOLING",
+  "at": "2026-12-08T04:22:54Z",
+  "board": "https://job-boards.greenhouse.io/bitpanda",
+  "why": "H=-52.0, open=24, new 7d=2, closed 7d=19, days since a new role=1"
+ },
+ {
   "company": "Ripple",
   "from": "HIRING",
   "to": "STEADY",
