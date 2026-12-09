@@ -1,5 +1,125 @@
 [
  {
+  "company": "Xapo Bank",
+  "from": "STEADY",
+  "to": "COOLING",
+  "at": "2026-12-09T04:46:02Z",
+  "board": "https://job-boards.greenhouse.io/xapo61",
+  "why": "H=-96.4, open=2, new 7d=0, closed 7d=1, days since a new role=19"
+ },
+ {
+  "company": "Trust Wallet",
+  "from": "COOLING",
+  "to": "STEADY",
+  "at": "2026-12-09T04:46:02Z",
+  "board": "https://jobs.ashbyhq.com/trust-wallet",
+  "why": "H=5.5, open=10, new 7d=1, closed 7d=2, days since a new role=1"
+ },
+ {
+  "company": "Tenderly",
+  "from": "COOLING",
+  "to": "FROZEN",
+  "at": "2026-12-09T04:46:02Z",
+  "board": "https://jobs.ashbyhq.com/tenderly",
+  "why": "H=-35.8, open=2, new 7d=0, closed 7d=1, days since a new role=21"
+ },
+ {
+  "company": "Sei Labs",
+  "from": "STEADY",
+  "to": "COOLING",
+  "at": "2026-12-09T04:46:02Z",
+  "board": "https://jobs.ashbyhq.com/sei-labs",
+  "why": "H=-91.6, open=7, new 7d=0, closed 7d=1, days since a new role=29"
+ },
+ {
+  "company": "Plasma",
+  "from": "STEADY",
+  "to": "HIRING",
+  "at": "2026-12-09T04:46:02Z",
+  "board": "https://jobs.ashbyhq.com/plasma",
+  "why": "H=36.5, open=4, new 7d=3, closed 7d=2, days since a new role=1"
+ },
+ {
+  "company": "Paradigm",
+  "from": "COOLING",
+  "to": "FROZEN",
+  "at": "2026-12-09T04:46:02Z",
+  "board": "https://jobs.ashbyhq.com/paradigm",
+  "why": "H=-87.8, open=4, new 7d=0, closed 7d=3, days since a new role=58"
+ },
+ {
+  "company": "Offchain Labs",
+  "from": "COOLING",
+  "to": "STEADY",
+  "at": "2026-12-09T04:46:02Z",
+  "board": "https://jobs.lever.co/offchainlabs",
+  "why": "H=8.1, open=10, new 7d=2, closed 7d=4, days since a new role=1"
+ },
+ {
+  "company": "Nethermind",
+  "from": "STEADY",
+  "to": "COOLING",
+  "at": "2026-12-09T04:46:02Z",
+  "board": "https://jobs.ashbyhq.com/nethermind",
+  "why": "H=-55.6, open=2, new 7d=0, closed 7d=1, days since a new role=9"
+ },
+ {
+  "company": "MoonPay",
+  "from": "STEADY",
+  "to": "HIRING",
+  "at": "2026-12-09T04:46:02Z",
+  "board": "https://jobs.lever.co/moonpay",
+  "why": "H=27.7, open=22, new 7d=4, closed 7d=3, days since a new role=1"
+ },
+ {
+  "company": "Luno",
+  "from": "HIRING",
+  "to": "STEADY",
+  "at": "2026-12-09T04:46:02Z",
+  "board": "https://job-boards.greenhouse.io/luno",
+  "why": "H=24.0, open=8, new 7d=3, closed 7d=1, days since a new role=5"
+ },
+ {
+  "company": "Filecoin Foundation",
+  "from": "FROZEN",
+  "to": "CHECK-BOARD",
+  "at": "2026-12-09T04:46:02Z",
+  "board": "https://job-boards.greenhouse.io/filecoinfoundation",
+  "why": "H=-96.4, open=0, new 7d=0, closed 7d=1, days since a new role=277"
+ },
+ {
+  "company": "FalconX",
+  "from": "STEADY",
+  "to": "HIRING",
+  "at": "2026-12-09T04:46:02Z",
+  "board": "https://job-boards.greenhouse.io/falconx",
+  "why": "H=30.6, open=17, new 7d=2, closed 7d=1, days since a new role=1"
+ },
+ {
+  "company": "Bybit",
+  "from": "HIRING",
+  "to": "STEADY",
+  "at": "2026-12-09T04:46:02Z",
+  "board": "https://job-boards.greenhouse.io/bybit",
+  "why": "H=20.2, open=148, new 7d=18, closed 7d=40, days since a new role=0"
+ },
+ {
+  "company": "Block",
+  "from": "COOLING",
+  "to": "STEADY",
+  "at": "2026-12-09T04:46:02Z",
+  "board": "https://job-boards.greenhouse.io/block",
+  "why": "H=-21.6, open=13, new 7d=1, closed 7d=3, days since a new role=0"
+ },
+ {
+  "company": "BitGo",
+  "from": "STEADY",
+  "to": "COOLING",
+  "at": "2026-12-09T04:46:02Z",
+  "board": "https://job-boards.greenhouse.io/bitgo",
+  "why": "H=-39.2, open=46, new 7d=0, closed 7d=6, days since a new role=21"
+ },
+ {
   "company": "Uniswap Labs",
   "from": "COOLING",
   "to": "STEADY",
