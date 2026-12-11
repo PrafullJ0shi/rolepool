@@ -1,5 +1,141 @@
 [
  {
+  "company": "Xapo Bank",
+  "from": "COOLING",
+  "to": "FROZEN",
+  "at": "2026-12-11T04:52:28Z",
+  "board": "https://job-boards.greenhouse.io/xapo61",
+  "why": "H=-52.0, open=2, new 7d=0, closed 7d=1, days since a new role=21"
+ },
+ {
+  "company": "Polymarket",
+  "from": "STEADY",
+  "to": "COOLING",
+  "at": "2026-12-11T04:52:28Z",
+  "board": "https://jobs.ashbyhq.com/polymarket",
+  "why": "H=-29.2, open=29, new 7d=1, closed 7d=1, days since a new role=4"
+ },
+ {
+  "company": "Plasma",
+  "from": "HIRING",
+  "to": "COOLING",
+  "at": "2026-12-11T04:52:28Z",
+  "board": "https://jobs.ashbyhq.com/plasma",
+  "why": "H=-53.4, open=4, new 7d=3, closed 7d=3, days since a new role=3"
+ },
+ {
+  "company": "Mesh",
+  "from": "COOLING",
+  "to": "STEADY",
+  "at": "2026-12-11T04:52:28Z",
+  "board": "https://job-boards.greenhouse.io/mesh",
+  "why": "H=11.8, open=25, new 7d=2, closed 7d=5, days since a new role=1"
+ },
+ {
+  "company": "Merkle Science",
+  "from": "STEADY",
+  "to": "COOLING",
+  "at": "2026-12-11T04:52:28Z",
+  "board": "https://jobs.lever.co/merklescience",
+  "why": "H=-32.7, open=23, new 7d=0, closed 7d=0, days since a new role=27"
+ },
+ {
+  "company": "Ledger",
+  "from": "STEADY",
+  "to": "COOLING",
+  "at": "2026-12-11T04:52:28Z",
+  "board": "https://jobs.ashbyhq.com/ledger",
+  "why": "H=-35.1, open=17, new 7d=0, closed 7d=3, days since a new role=8"
+ },
+ {
+  "company": "Helius",
+  "from": "STEADY",
+  "to": "COOLING",
+  "at": "2026-12-11T04:52:28Z",
+  "board": "https://jobs.ashbyhq.com/helius",
+  "why": "H=-56.1, open=7, new 7d=0, closed 7d=1, days since a new role=10"
+ },
+ {
+  "company": "GSR",
+  "from": "STEADY",
+  "to": "COOLING",
+  "at": "2026-12-11T04:52:28Z",
+  "board": "https://job-boards.greenhouse.io/gsrmarkets",
+  "why": "H=-65.5, open=8, new 7d=1, closed 7d=2, days since a new role=6"
+ },
+ {
+  "company": "Gauntlet",
+  "from": "COOLING",
+  "to": "STEADY",
+  "at": "2026-12-11T04:52:28Z",
+  "board": "https://jobs.lever.co/gauntlet",
+  "why": "H=38.4, open=4, new 7d=1, closed 7d=0, days since a new role=1"
+ },
+ {
+  "company": "Flowdesk",
+  "from": "STEADY",
+  "to": "COOLING",
+  "at": "2026-12-11T04:52:28Z",
+  "board": "https://job-boards.greenhouse.io/flowdesk",
+  "why": "H=-36.0, open=10, new 7d=1, closed 7d=1, days since a new role=4"
+ },
+ {
+  "company": "FalconX",
+  "from": "HIRING",
+  "to": "STEADY",
+  "at": "2026-12-11T04:52:28Z",
+  "board": "https://job-boards.greenhouse.io/falconx",
+  "why": "H=23.2, open=19, new 7d=3, closed 7d=2, days since a new role=2"
+ },
+ {
+  "company": "Elliptic",
+  "from": "STEADY",
+  "to": "COOLING",
+  "at": "2026-12-11T04:52:28Z",
+  "board": "https://jobs.ashbyhq.com/elliptic",
+  "why": "H=-41.4, open=21, new 7d=1, closed 7d=2, days since a new role=4"
+ },
+ {
+  "company": "Coinflow",
+  "from": "STEADY",
+  "to": "COOLING",
+  "at": "2026-12-11T04:52:28Z",
+  "board": "https://jobs.ashbyhq.com/Coinflow",
+  "why": "H=-49.7, open=17, new 7d=1, closed 7d=2, days since a new role=1"
+ },
+ {
+  "company": "Brave",
+  "from": "STEADY",
+  "to": "COOLING",
+  "at": "2026-12-11T04:52:28Z",
+  "board": "https://job-boards.greenhouse.io/brave",
+  "why": "H=-57.5, open=10, new 7d=0, closed 7d=1, days since a new role=18"
+ },
+ {
+  "company": "Blockworks",
+  "from": "STEADY",
+  "to": "COOLING",
+  "at": "2026-12-11T04:52:28Z",
+  "board": "https://jobs.ashbyhq.com/Blockworks",
+  "why": "H=-32.9, open=3, new 7d=1, closed 7d=1, days since a new role=2"
+ },
+ {
+  "company": "Anagram",
+  "from": "STEADY",
+  "to": "FROZEN",
+  "at": "2026-12-11T04:52:28Z",
+  "board": "https://jobs.ashbyhq.com/anagram",
+  "why": "H=3.1, open=1, new 7d=0, closed 7d=0, days since a new role=21"
+ },
+ {
+  "company": "Allium",
+  "from": "COOLING",
+  "to": "STEADY",
+  "at": "2026-12-11T04:52:28Z",
+  "board": "https://jobs.ashbyhq.com/allium",
+  "why": "H=-24.4, open=9, new 7d=1, closed 7d=0, days since a new role=4"
+ },
+ {
   "company": "Uniswap Labs",
   "from": "STEADY",
   "to": "COOLING",
