@@ -1,5 +1,93 @@
 [
  {
+  "company": "Securitize",
+  "from": "STEADY",
+  "to": "COOLING",
+  "at": "2026-12-12T04:44:18Z",
+  "board": "https://job-boards.greenhouse.io/securitize",
+  "why": "H=-61.6, open=8, new 7d=2, closed 7d=2, days since a new role=5"
+ },
+ {
+  "company": "Rain",
+  "from": "STEADY",
+  "to": "COOLING",
+  "at": "2026-12-12T04:44:18Z",
+  "board": "https://jobs.ashbyhq.com/rain",
+  "why": "H=-43.2, open=46, new 7d=3, closed 7d=2, days since a new role=2"
+ },
+ {
+  "company": "Parity Technologies",
+  "from": "FROZEN",
+  "to": "STEADY",
+  "at": "2026-12-12T04:44:18Z",
+  "board": "https://jobs.ashbyhq.com/parity",
+  "why": "H=96.4, open=1, new 7d=1, closed 7d=0, days since a new role=1"
+ },
+ {
+  "company": "OpenZeppelin",
+  "from": "STEADY",
+  "to": "HIRING",
+  "at": "2026-12-12T04:44:18Z",
+  "board": "https://job-boards.greenhouse.io/openzeppelin",
+  "why": "H=74.3, open=8, new 7d=3, closed 7d=0, days since a new role=0"
+ },
+ {
+  "company": "Mysten Labs",
+  "from": "COOLING",
+  "to": "FROZEN",
+  "at": "2026-12-12T04:44:18Z",
+  "board": "https://jobs.ashbyhq.com/mystenlabs",
+  "why": "H=-80.5, open=6, new 7d=0, closed 7d=3, days since a new role=53"
+ },
+ {
+  "company": "Impossible Cloud",
+  "from": "STEADY",
+  "to": "FROZEN",
+  "at": "2026-12-12T04:44:18Z",
+  "board": "https://jobs.lever.co/impossiblecloud",
+  "why": "H=0.0, open=10, new 7d=0, closed 7d=0, days since a new role=60"
+ },
+ {
+  "company": "Hashgraph",
+  "from": "FROZEN",
+  "to": "STEADY",
+  "at": "2026-12-12T04:44:18Z",
+  "board": "https://jobs.ashbyhq.com/hashgraph",
+  "why": "H=30.9, open=3, new 7d=1, closed 7d=1, days since a new role=1"
+ },
+ {
+  "company": "FalconX",
+  "from": "STEADY",
+  "to": "HIRING",
+  "at": "2026-12-12T04:44:18Z",
+  "board": "https://job-boards.greenhouse.io/falconx",
+  "why": "H=41.2, open=20, new 7d=4, closed 7d=2, days since a new role=1"
+ },
+ {
+  "company": "Crypto Finance",
+  "from": "FROZEN",
+  "to": "CHECK-BOARD",
+  "at": "2026-12-12T04:44:18Z",
+  "board": "https://apply.workable.com/crypto-finance",
+  "why": "H=-73.2, open=0, new 7d=0, closed 7d=2, days since a new role=43"
+ },
+ {
+  "company": "Bitpanda",
+  "from": "COOLING",
+  "to": "STEADY",
+  "at": "2026-12-12T04:44:18Z",
+  "board": "https://job-boards.greenhouse.io/bitpanda",
+  "why": "H=-13.6, open=25, new 7d=3, closed 7d=6, days since a new role=0"
+ },
+ {
+  "company": "Animoca Brands",
+  "from": "STEADY",
+  "to": "COOLING",
+  "at": "2026-12-12T04:44:18Z",
+  "board": "https://jobs.lever.co/animocabrands",
+  "why": "H=-24.2, open=11, new 7d=0, closed 7d=0, days since a new role=30"
+ },
+ {
   "company": "Xapo Bank",
   "from": "COOLING",
   "to": "FROZEN",
